@@ -227,7 +227,17 @@ def main():
     log = picks_log.load()
     n_new = picks_log.update(log, cards, datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"))
     picks_log.save(log)
-    out["clv"] = picks_log.clv(log, pd.read_parquet(ROOT / "data" / "games.parquet"))
+    gms = pd.read_parquet(ROOT / "data" / "games.parquet")
+    out["clv"] = picks_log.clv(log, gms)
+    # the season record is graded on the frozen posted plays, so it never shifts when the model changes
+    out["record"] = picks_log.graded(log, gms)
+    rec = {}
+    for mk in ("Spread", "Total", "Moneyline"):
+        z = [q for q in out["record"] if q["market"] == mk]
+        rec[mk] = {"w": sum(q["result"] == "W" for q in z), "l": sum(q["result"] == "L" for q in z),
+                   "p": sum(q["result"] == "P" for q in z), "units": round(sum(q["units"] for q in z), 2)}
+    out["ytd"] = rec
+    print(f"record (posted plays): {rec}")
     print(f"picks log: {len(log)} plays ({n_new} new); CLV {out['clv']['summary']}")
 
     # ---- line shopping: model vs every sportsbook's own line and price -----------------------------

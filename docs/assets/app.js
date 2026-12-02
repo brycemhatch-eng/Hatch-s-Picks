@@ -360,12 +360,16 @@ function pageLines() {
 // ---------------------------------------------------------------- 2026 record
 function pageRecord() {
   $('#hero').innerHTML = '';
-  const rows = ML.games.filter(g => g.final).flatMap(g => g.bets.filter(b => b.edge >= THR[b.market] && b.result).map(b => ({g, b}))).sort((a, b) => b.g.day.localeCompare(a.g.day));
+  // graded on the plays exactly as first posted (pick, line, price), so past results never change
+  const rows = ML.record ? ML.record.map(r => ({g: {id: r.id, week: r.week, day: r.day, home: r.home, away: r.away, home_score: r.home_score, away_score: r.away_score},
+    b: {market: r.market, pick: r.pick, odds: r.odds, edge: r.edge, unit: r.market === 'Moneyline' ? '%' : 'pts', result: r.result}}))
+    : ML.games.filter(g => g.final).flatMap(g => g.bets.filter(b => b.edge >= THR[b.market] && b.result).map(b => ({g, b}))).sort((a, b) => b.g.day.localeCompare(a.g.day));
+  const firstWk = ML.record && ML.record.length ? Math.min(...ML.record.map(r => r.week)) : null;
   const by = m => { const r = rows.filter(x => x.b.market === m); return {w: r.filter(x => x.b.result === 'W').length, l: r.filter(x => x.b.result === 'L').length, p: r.filter(x => x.b.result === 'P').length,
     u: r.reduce((s, x) => s + (x.b.result === 'W' ? payout(x.b.odds) : x.b.result === 'L' ? -1 : 0), 0)}; };
   const mk = ['Spread', 'Total', 'Moneyline'].map(m => [m, by(m)]), tu = mk.reduce((s, [, x]) => s + x.u, 0);
   const wins = ML.games.filter(g => g.final && g.home_score !== g.away_score), su = wins.filter(g => (g.home_score > g.away_score) === (g.p_home >= .5)).length;
-  $('#app').innerHTML = `<div class="head"><div><div class="eyebrow">Live test · out of sample</div><h2>${ML.season} record</h2><p>Every play the model flagged this season, graded against the final score. The model only saw games played before each kickoff.</p></div></div>
+  $('#app').innerHTML = `<div class="head"><div><div class="eyebrow">Live test · out of sample</div><h2>${ML.season} record</h2><p>Every play the site flagged${firstWk ? ` since Week ${firstWk}` : ''}, graded exactly as it was first posted — same pick, line and price — against the final score. Model updates never change past results.</p></div></div>
     <div class="kpis"><div><b class="num">${su}–${wins.length - su}</b><small>winners picked straight up</small><em>${pct(su / (wins.length || 1), 1)}</em></div>${mk.map(([m, x]) => `<div><b class="num">${x.w}–${x.l}${x.p ? '–' + x.p : ''}</b><small>${m} plays</small><em class="${x.u >= 0 ? 'pos' : 'neg'}">${money(x.u * stake)} at $${stake}</em>${x.w + x.l ? `<small class="ci">${ci(x.w, x.w + x.l)}</small>` : ''}</div>`).join('')}<div><b class="num ${tu >= 0 ? 'pos' : 'neg'}">${money(tu * stake)}</b><small>net at $${stake}/play</small></div></div>
     ${clvCard()}
     <div class="card"><h3>Graded plays</h3><div class="tbl"><table><thead><tr><th>Wk</th><th>Game</th><th>Play</th><th class="n">Odds</th><th class="n">Edge</th><th>Final</th><th>Result</th><th class="n">Profit</th></tr></thead><tbody>

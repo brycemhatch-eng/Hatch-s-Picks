@@ -122,6 +122,45 @@ def clv(log: dict, games: pd.DataFrame) -> dict:
     return {"rows": rows, "summary": summ}
 
 
+def payout(o):
+    o = float(o)
+    return o / 100 if o > 0 else 100 / -o
+
+
+def graded(log: dict, games: pd.DataFrame) -> list:
+    """The season record, graded on what the site actually showed: the pick, line and price at the moment a
+    play was first posted. Unlike re-running today's model over old games, this never changes after the fact."""
+    g = games.set_index("game_id")
+    out = []
+    for e in log.values():
+        if e["game_id"] not in g.index:
+            continue
+        x = g.loc[e["game_id"]]
+        if pd.isna(x.result):
+            continue
+        res = None
+        if e["market"] == "Spread":
+            m = x.result if e["side"] == "home" else -x.result     # margin of the team we took
+            v = m + e["line"]
+            res = "W" if v > 0 else "L" if v < 0 else "P"
+        elif e["market"] == "Total":
+            v = (x.total - e["line"]) * (1 if e["side"] == "over" else -1)
+            res = "W" if v > 0 else "L" if v < 0 else "P"
+        elif e["market"] == "Moneyline":
+            if x.result == 0:
+                res = "P"
+            else:
+                res = "W" if (x.result > 0) == (e["side"] == "home") else "L"
+        odds = e.get("odds") or -110
+        out.append({"id": e["game_id"], "week": int(e["week"]), "day": str(x.gameday)[:10], "home": x.home_team,
+                    "away": x.away_team, "home_score": int(x.home_score), "away_score": int(x.away_score),
+                    "market": e["market"], "pick": e["pick"], "odds": odds, "edge": e["edge"],
+                    "posted_at": e["posted_at"], "result": res,
+                    "units": 0.0 if res == "P" else (round(payout(odds), 3) if res == "W" else -1.0)})
+    out.sort(key=lambda r: (r["day"], r["id"], r["market"]), reverse=True)
+    return out
+
+
 if __name__ == "__main__":
     if "--backfill" in sys.argv:
         log = backfill()
