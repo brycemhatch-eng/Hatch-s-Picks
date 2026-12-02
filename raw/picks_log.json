@@ -1,4 +1,28 @@
 {
+"2026_06_ARI_LA|SU": {
+"edge": null,
+"game_id": "2026_06_ARI_LA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.834,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
+"2026_06_BAL_CLE|SU": {
+"edge": null,
+"game_id": "2026_06_BAL_CLE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.713,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 6
+},
 "2026_06_BAL_CLE|Total": {
 "edge": 4.8,
 "game_id": "2026_06_BAL_CLE",
@@ -8,6 +32,30 @@
 "pick": "Over 39.5",
 "posted_at": "2026-10-17 15:31",
 "side": "over",
+"week": 6
+},
+"2026_06_BUF_LV|SU": {
+"edge": null,
+"game_id": "2026_06_BUF_LV",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.728,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 6
+},
+"2026_06_CAR_PHI|SU": {
+"edge": null,
+"game_id": "2026_06_CAR_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.538,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 6
 },
 "2026_06_CAR_PHI|Spread": {
@@ -32,6 +80,18 @@
 "side": "over",
 "week": 6
 },
+"2026_06_CHI_ATL|SU": {
+"edge": null,
+"game_id": "2026_06_CHI_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.621,
+"pick": "ATL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
 "2026_06_CHI_ATL|Spread": {
 "edge": 4.9,
 "game_id": "2026_06_CHI_ATL",
@@ -54,6 +114,18 @@
 "side": "under",
 "week": 6
 },
+"2026_06_DAL_GB|SU": {
+"edge": null,
+"game_id": "2026_06_DAL_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.647,
+"pick": "GB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
 "2026_06_DAL_GB|Spread": {
 "edge": 5.2,
 "game_id": "2026_06_DAL_GB",
@@ -62,6 +134,30 @@
 "odds": -122.0,
 "pick": "GB +1.5",
 "posted_at": "2026-10-18 23:10",
+"side": "home",
+"week": 6
+},
+"2026_06_HOU_JAX|SU": {
+"edge": null,
+"game_id": "2026_06_HOU_JAX",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.679,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
+"2026_06_LAC_KC|SU": {
+"edge": null,
+"game_id": "2026_06_LAC_KC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.852,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
 "side": "home",
 "week": 6
 },
@@ -87,6 +183,18 @@
 "side": "over",
 "week": 6
 },
+"2026_06_NO_NYG|SU": {
+"edge": null,
+"game_id": "2026_06_NO_NYG",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.644,
+"pick": "NYG",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
 "2026_06_NO_NYG|Spread": {
 "edge": 5.5,
 "game_id": "2026_06_NO_NYG",
@@ -96,6 +204,30 @@
 "pick": "NYG +1.5",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 6
+},
+"2026_06_NYJ_NE|SU": {
+"edge": null,
+"game_id": "2026_06_NYJ_NE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.795,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
+"2026_06_PIT_TB|SU": {
+"edge": null,
+"game_id": "2026_06_PIT_TB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.529,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 6
 },
 "2026_06_PIT_TB|Total": {
@@ -109,6 +241,30 @@
 "side": "over",
 "week": 6
 },
+"2026_06_SEA_DEN|SU": {
+"edge": null,
+"game_id": "2026_06_SEA_DEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.512,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 6
+},
+"2026_06_TEN_IND|SU": {
+"edge": null,
+"game_id": "2026_06_TEN_IND",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.81,
+"pick": "IND",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 6
+},
 "2026_06_TEN_IND|Spread": {
 "edge": 3.2,
 "game_id": "2026_06_TEN_IND",
@@ -117,6 +273,18 @@
 "odds": -105.0,
 "pick": "IND -7",
 "posted_at": "2026-10-17 15:31",
+"side": "home",
+"week": 6
+},
+"2026_06_WAS_SF|SU": {
+"edge": null,
+"game_id": "2026_06_WAS_SF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.862,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
 "side": "home",
 "week": 6
 },
@@ -142,6 +310,18 @@
 "side": "under",
 "week": 6
 },
+"2026_07_CIN_BAL|SU": {
+"edge": null,
+"game_id": "2026_07_CIN_BAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.553,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 7
+},
 "2026_07_CIN_BAL|Total": {
 "edge": 3.4,
 "game_id": "2026_07_CIN_BAL",
@@ -151,6 +331,30 @@
 "pick": "Under 50.5",
 "posted_at": "2026-10-15 14:56",
 "side": "under",
+"week": 7
+},
+"2026_07_CLE_TEN|SU": {
+"edge": null,
+"game_id": "2026_07_CLE_TEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.573,
+"pick": "CLE",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 7
+},
+"2026_07_DAL_PHI|SU": {
+"edge": null,
+"game_id": "2026_07_DAL_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.574,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 7
 },
 "2026_07_DAL_PHI|Spread": {
@@ -175,6 +379,18 @@
 "side": "over",
 "week": 7
 },
+"2026_07_DEN_ARI|SU": {
+"edge": null,
+"game_id": "2026_07_DEN_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.687,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 7
+},
 "2026_07_DEN_ARI|Total": {
 "edge": 3.7,
 "game_id": "2026_07_DEN_ARI",
@@ -186,6 +402,30 @@
 "side": "over",
 "week": 7
 },
+"2026_07_GB_DET|SU": {
+"edge": null,
+"game_id": "2026_07_GB_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.676,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 7
+},
+"2026_07_IND_MIN|SU": {
+"edge": null,
+"game_id": "2026_07_IND_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.73,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 7
+},
 "2026_07_IND_MIN|Total": {
 "edge": 3.0,
 "game_id": "2026_07_IND_MIN",
@@ -195,6 +435,18 @@
 "pick": "Over 41.5",
 "posted_at": "2026-10-19 18:43",
 "side": "over",
+"week": 7
+},
+"2026_07_KC_SEA|SU": {
+"edge": null,
+"game_id": "2026_07_KC_SEA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.616,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 7
 },
 "2026_07_KC_SEA|Spread": {
@@ -219,6 +471,18 @@
 "side": "over",
 "week": 7
 },
+"2026_07_LA_LV|SU": {
+"edge": null,
+"game_id": "2026_07_LA_LV",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.697,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 7
+},
 "2026_07_LA_LV|Total": {
 "edge": 3.6,
 "game_id": "2026_07_LA_LV",
@@ -230,6 +494,18 @@
 "side": "over",
 "week": 7
 },
+"2026_07_MIA_NYJ|SU": {
+"edge": null,
+"game_id": "2026_07_MIA_NYJ",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.616,
+"pick": "NYJ",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 7
+},
 "2026_07_MIA_NYJ|Total": {
 "edge": 3.2,
 "game_id": "2026_07_MIA_NYJ",
@@ -239,6 +515,18 @@
 "pick": "Over 38.5",
 "posted_at": "2026-10-15 14:56",
 "side": "over",
+"week": 7
+},
+"2026_07_NE_CHI|SU": {
+"edge": null,
+"game_id": "2026_07_NE_CHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.572,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 7
 },
 "2026_07_NE_CHI|Spread": {
@@ -263,6 +551,18 @@
 "side": "under",
 "week": 7
 },
+"2026_07_NYG_HOU|SU": {
+"edge": null,
+"game_id": "2026_07_NYG_HOU",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.694,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 7
+},
 "2026_07_NYG_HOU|Spread": {
 "edge": 3.2,
 "game_id": "2026_07_NYG_HOU",
@@ -285,6 +585,42 @@
 "side": "over",
 "week": 7
 },
+"2026_07_PIT_NO|SU": {
+"edge": null,
+"game_id": "2026_07_PIT_NO",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.654,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 7
+},
+"2026_07_SF_ATL|SU": {
+"edge": null,
+"game_id": "2026_07_SF_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.63,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 7
+},
+"2026_07_TB_CAR|SU": {
+"edge": null,
+"game_id": "2026_07_TB_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.629,
+"pick": "CAR",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 7
+},
 "2026_07_TB_CAR|Spread": {
 "edge": 3.7,
 "game_id": "2026_07_TB_CAR",
@@ -296,6 +632,18 @@
 "side": "home",
 "week": 7
 },
+"2026_08_ARI_DAL|SU": {
+"edge": null,
+"game_id": "2026_08_ARI_DAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.712,
+"pick": "DAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
 "2026_08_ARI_DAL|Total": {
 "edge": 3.2,
 "game_id": "2026_08_ARI_DAL",
@@ -305,6 +653,18 @@
 "pick": "Under 54.5",
 "posted_at": "2026-10-26 18:40",
 "side": "under",
+"week": 8
+},
+"2026_08_ATL_TB|SU": {
+"edge": null,
+"game_id": "2026_08_ATL_TB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.56,
+"pick": "ATL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 8
 },
 "2026_08_ATL_TB|Total": {
@@ -318,6 +678,18 @@
 "side": "under",
 "week": 8
 },
+"2026_08_BAL_BUF|SU": {
+"edge": null,
+"game_id": "2026_08_BAL_BUF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.696,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
 "2026_08_BAL_BUF|Spread": {
 "edge": 4.0,
 "game_id": "2026_08_BAL_BUF",
@@ -326,6 +698,42 @@
 "odds": -120.0,
 "pick": "BUF -2.5",
 "posted_at": "2026-10-21 17:09",
+"side": "home",
+"week": 8
+},
+"2026_08_CAR_GB|SU": {
+"edge": null,
+"game_id": "2026_08_CAR_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.65,
+"pick": "GB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
+"2026_08_CHI_SEA|SU": {
+"edge": null,
+"game_id": "2026_08_CHI_SEA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.755,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
+"2026_08_CLE_PIT|SU": {
+"edge": null,
+"game_id": "2026_08_CLE_PIT",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.748,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
 "side": "home",
 "week": 8
 },
@@ -351,6 +759,30 @@
 "side": "over",
 "week": 8
 },
+"2026_08_IND_JAX|SU": {
+"edge": null,
+"game_id": "2026_08_IND_JAX",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.812,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
+"2026_08_KC_DEN|SU": {
+"edge": null,
+"game_id": "2026_08_KC_DEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.544,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 8
+},
 "2026_08_KC_DEN|Total": {
 "edge": 3.0,
 "game_id": "2026_08_KC_DEN",
@@ -360,6 +792,18 @@
 "pick": "Over 40.5",
 "posted_at": "2026-10-28 18:20",
 "side": "over",
+"week": 8
+},
+"2026_08_LAC_LA|SU": {
+"edge": null,
+"game_id": "2026_08_LAC_LA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.809,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 8
 },
 "2026_08_LAC_LA|Spread": {
@@ -384,6 +828,18 @@
 "side": "over",
 "week": 8
 },
+"2026_08_LV_NYJ|SU": {
+"edge": null,
+"game_id": "2026_08_LV_NYJ",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.571,
+"pick": "NYJ",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
 "2026_08_LV_NYJ|Spread": {
 "edge": 3.5,
 "game_id": "2026_08_LV_NYJ",
@@ -406,6 +862,30 @@
 "side": "over",
 "week": 8
 },
+"2026_08_MIN_DET|SU": {
+"edge": null,
+"game_id": "2026_08_MIN_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.584,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
+"2026_08_NE_MIA|SU": {
+"edge": null,
+"game_id": "2026_08_NE_MIA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.748,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 8
+},
 "2026_08_NE_MIA|Total": {
 "edge": 3.5,
 "game_id": "2026_08_NE_MIA",
@@ -415,6 +895,18 @@
 "pick": "Under 44.5",
 "posted_at": "2026-10-21 17:09",
 "side": "under",
+"week": 8
+},
+"2026_08_PHI_WAS|SU": {
+"edge": null,
+"game_id": "2026_08_PHI_WAS",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.515,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 8
 },
 "2026_08_PHI_WAS|Total": {
@@ -428,6 +920,18 @@
 "side": "over",
 "week": 8
 },
+"2026_08_TEN_CIN|SU": {
+"edge": null,
+"game_id": "2026_08_TEN_CIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.873,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 8
+},
 "2026_08_TEN_CIN|Spread": {
 "edge": 3.5,
 "game_id": "2026_08_TEN_CIN",
@@ -439,6 +943,18 @@
 "side": "home",
 "week": 8
 },
+"2026_09_ARI_SEA|SU": {
+"edge": null,
+"game_id": "2026_09_ARI_SEA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.856,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
 "2026_09_ARI_SEA|Total": {
 "edge": 3.2,
 "game_id": "2026_09_ARI_SEA",
@@ -448,6 +964,18 @@
 "pick": "Over 39.5",
 "posted_at": "2026-11-07 17:46",
 "side": "over",
+"week": 9
+},
+"2026_09_BUF_MIN|SU": {
+"edge": null,
+"game_id": "2026_09_BUF_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.511,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 9
 },
 "2026_09_BUF_MIN|Total": {
@@ -469,6 +997,18 @@
 "odds": -162.0,
 "pick": "CIN ML",
 "posted_at": "2026-11-03 19:30",
+"side": "away",
+"week": 9
+},
+"2026_09_CIN_ATL|SU": {
+"edge": null,
+"game_id": "2026_09_CIN_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.531,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
 "side": "away",
 "week": 9
 },
@@ -494,6 +1034,30 @@
 "side": "under",
 "week": 9
 },
+"2026_09_CLE_NO|SU": {
+"edge": null,
+"game_id": "2026_09_CLE_NO",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.623,
+"pick": "NO",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
+"2026_09_DAL_IND|SU": {
+"edge": null,
+"game_id": "2026_09_DAL_IND",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.574,
+"pick": "IND",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
 "2026_09_DAL_IND|Spread": {
 "edge": 3.2,
 "game_id": "2026_09_DAL_IND",
@@ -503,6 +1067,18 @@
 "pick": "IND +3.5",
 "posted_at": "2026-10-28 18:20",
 "side": "home",
+"week": 9
+},
+"2026_09_DEN_CAR|SU": {
+"edge": null,
+"game_id": "2026_09_DEN_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.513,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 9
 },
 "2026_09_DEN_CAR|Total": {
@@ -516,6 +1092,30 @@
 "side": "over",
 "week": 9
 },
+"2026_09_DET_MIA|SU": {
+"edge": null,
+"game_id": "2026_09_DET_MIA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.756,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 9
+},
+"2026_09_GB_NE|SU": {
+"edge": null,
+"game_id": "2026_09_GB_NE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.644,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
 "2026_09_GB_NE|Total": {
 "edge": 3.4,
 "game_id": "2026_09_GB_NE",
@@ -525,6 +1125,18 @@
 "pick": "Over 44.5",
 "posted_at": "2026-11-07 17:46",
 "side": "over",
+"week": 9
+},
+"2026_09_HOU_LAC|SU": {
+"edge": null,
+"game_id": "2026_09_HOU_LAC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.625,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 9
 },
 "2026_09_HOU_LAC|Total": {
@@ -546,6 +1158,18 @@
 "odds": 130.0,
 "pick": "JAX ML",
 "posted_at": "2026-10-28 18:20",
+"side": "away",
+"week": 9
+},
+"2026_09_JAX_BAL|SU": {
+"edge": null,
+"game_id": "2026_09_JAX_BAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.544,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
 "side": "away",
 "week": 9
 },
@@ -571,6 +1195,30 @@
 "side": "over",
 "week": 9
 },
+"2026_09_LA_WAS|SU": {
+"edge": null,
+"game_id": "2026_09_LA_WAS",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.705,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 9
+},
+"2026_09_LV_SF|SU": {
+"edge": null,
+"game_id": "2026_09_LV_SF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.872,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
 "2026_09_LV_SF|Spread": {
 "edge": 4.1,
 "game_id": "2026_09_LV_SF",
@@ -593,6 +1241,18 @@
 "side": "under",
 "week": 9
 },
+"2026_09_NYG_PHI|SU": {
+"edge": null,
+"game_id": "2026_09_NYG_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.586,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
 "2026_09_NYG_PHI|Total": {
 "edge": 3.0,
 "game_id": "2026_09_NYG_PHI",
@@ -602,6 +1262,30 @@
 "pick": "Over 39.5",
 "posted_at": "2026-11-03 19:30",
 "side": "over",
+"week": 9
+},
+"2026_09_NYJ_KC|SU": {
+"edge": null,
+"game_id": "2026_09_NYJ_KC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.829,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 9
+},
+"2026_09_TB_CHI|SU": {
+"edge": null,
+"game_id": "2026_09_TB_CHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.663,
+"pick": "CHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 9
 },
 "2026_09_TB_CHI|Total": {
@@ -614,6 +1298,42 @@
 "posted_at": "2026-11-04 19:44",
 "side": "under",
 "week": 9
+},
+"2026_10_BUF_NYJ|SU": {
+"edge": null,
+"game_id": "2026_10_BUF_NYJ",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.74,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 10
+},
+"2026_10_CAR_NO|SU": {
+"edge": null,
+"game_id": "2026_10_CAR_NO",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.549,
+"pick": "CAR",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 10
+},
+"2026_10_HOU_CLE|SU": {
+"edge": null,
+"game_id": "2026_10_HOU_CLE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.623,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 10
 },
 "2026_10_HOU_CLE|Spread": {
 "edge": 3.2,
@@ -637,6 +1357,18 @@
 "side": "over",
 "week": 10
 },
+"2026_10_JAX_TEN|SU": {
+"edge": null,
+"game_id": "2026_10_JAX_TEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.846,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 10
+},
 "2026_10_JAX_TEN|Spread": {
 "edge": 3.3,
 "game_id": "2026_10_JAX_TEN",
@@ -645,6 +1377,18 @@
 "odds": -115.0,
 "pick": "JAX -10.5",
 "posted_at": "2026-11-14 17:58",
+"side": "away",
+"week": 10
+},
+"2026_10_KC_ATL|SU": {
+"edge": null,
+"game_id": "2026_10_KC_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.569,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
 "side": "away",
 "week": 10
 },
@@ -670,6 +1414,18 @@
 "side": "home",
 "week": 10
 },
+"2026_10_LAC_BAL|SU": {
+"edge": null,
+"game_id": "2026_10_LAC_BAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.792,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 10
+},
 "2026_10_LAC_BAL|Spread": {
 "edge": 4.1,
 "game_id": "2026_10_LAC_BAL",
@@ -679,6 +1435,18 @@
 "pick": "BAL -1.5",
 "posted_at": "2026-11-03 19:30",
 "side": "home",
+"week": 10
+},
+"2026_10_LA_ARI|SU": {
+"edge": null,
+"game_id": "2026_10_LA_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.747,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 10
 },
 "2026_10_LA_ARI|Total": {
@@ -692,6 +1460,18 @@
 "side": "over",
 "week": 10
 },
+"2026_10_MIA_IND|SU": {
+"edge": null,
+"game_id": "2026_10_MIA_IND",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.733,
+"pick": "IND",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 10
+},
 "2026_10_MIA_IND|Total": {
 "edge": 3.7,
 "game_id": "2026_10_MIA_IND",
@@ -701,6 +1481,30 @@
 "pick": "Over 40.5",
 "posted_at": "2026-11-09 22:18",
 "side": "over",
+"week": 10
+},
+"2026_10_MIN_GB|SU": {
+"edge": null,
+"game_id": "2026_10_MIN_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.524,
+"pick": "GB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 10
+},
+"2026_10_NE_DET|SU": {
+"edge": null,
+"game_id": "2026_10_NE_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.516,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 10
 },
 "2026_10_NE_DET|Total": {
@@ -714,6 +1518,30 @@
 "side": "over",
 "week": 10
 },
+"2026_10_PIT_CIN|SU": {
+"edge": null,
+"game_id": "2026_10_PIT_CIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.61,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 10
+},
+"2026_10_SEA_LV|SU": {
+"edge": null,
+"game_id": "2026_10_SEA_LV",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.717,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 10
+},
 "2026_10_SEA_LV|Total": {
 "edge": 3.1,
 "game_id": "2026_10_SEA_LV",
@@ -724,6 +1552,42 @@
 "posted_at": "2026-11-10 19:42",
 "side": "over",
 "week": 10
+},
+"2026_10_SF_DAL|SU": {
+"edge": null,
+"game_id": "2026_10_SF_DAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.699,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 10
+},
+"2026_10_WAS_NYG|SU": {
+"edge": null,
+"game_id": "2026_10_WAS_NYG",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.612,
+"pick": "NYG",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 10
+},
+"2026_11_ARI_KC|SU": {
+"edge": null,
+"game_id": "2026_11_ARI_KC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.856,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
 },
 "2026_11_ARI_KC|Total": {
 "edge": 5.0,
@@ -736,6 +1600,30 @@
 "side": "over",
 "week": 11
 },
+"2026_11_BAL_CAR|SU": {
+"edge": null,
+"game_id": "2026_11_BAL_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.554,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 11
+},
+"2026_11_CIN_WAS|SU": {
+"edge": null,
+"game_id": "2026_11_CIN_WAS",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.626,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 11
+},
 "2026_11_CIN_WAS|Total": {
 "edge": 3.9,
 "game_id": "2026_11_CIN_WAS",
@@ -745,6 +1633,18 @@
 "pick": "Under 52.5",
 "posted_at": "2026-11-17 20:51",
 "side": "under",
+"week": 11
+},
+"2026_11_IND_HOU|SU": {
+"edge": null,
+"game_id": "2026_11_IND_HOU",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.651,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 11
 },
 "2026_11_IND_HOU|Spread": {
@@ -769,6 +1669,30 @@
 "side": "over",
 "week": 11
 },
+"2026_11_JAX_NYG|SU": {
+"edge": null,
+"game_id": "2026_11_JAX_NYG",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.694,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 11
+},
+"2026_11_LV_DEN|SU": {
+"edge": null,
+"game_id": "2026_11_LV_DEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.767,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
+},
 "2026_11_LV_DEN|Spread": {
 "edge": 4.1,
 "game_id": "2026_11_LV_DEN",
@@ -791,6 +1715,30 @@
 "side": "over",
 "week": 11
 },
+"2026_11_MIA_BUF|SU": {
+"edge": null,
+"game_id": "2026_11_MIA_BUF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.868,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
+},
+"2026_11_MIN_SF|SU": {
+"edge": null,
+"game_id": "2026_11_MIN_SF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.633,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
+},
 "2026_11_MIN_SF|Total": {
 "edge": 4.2,
 "game_id": "2026_11_MIN_SF",
@@ -800,6 +1748,18 @@
 "pick": "Under 46.5",
 "posted_at": "2026-11-11 19:34",
 "side": "under",
+"week": 11
+},
+"2026_11_NO_CHI|SU": {
+"edge": null,
+"game_id": "2026_11_NO_CHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.729,
+"pick": "CHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 11
 },
 "2026_11_NO_CHI|Spread": {
@@ -824,6 +1784,18 @@
 "side": "under",
 "week": 11
 },
+"2026_11_NYJ_LAC|SU": {
+"edge": null,
+"game_id": "2026_11_NYJ_LAC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.556,
+"pick": "LAC",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
+},
 "2026_11_NYJ_LAC|Spread": {
 "edge": 3.0,
 "game_id": "2026_11_NYJ_LAC",
@@ -844,6 +1816,18 @@
 "pick": "Over 42.5",
 "posted_at": "2026-11-11 19:34",
 "side": "over",
+"week": 11
+},
+"2026_11_PIT_PHI|SU": {
+"edge": null,
+"game_id": "2026_11_PIT_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.564,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 11
 },
 "2026_11_PIT_PHI|Spread": {
@@ -868,6 +1852,18 @@
 "side": "over",
 "week": 11
 },
+"2026_11_TB_DET|SU": {
+"edge": null,
+"game_id": "2026_11_TB_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.754,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
+},
 "2026_11_TB_DET|Spread": {
 "edge": 3.1,
 "game_id": "2026_11_TB_DET",
@@ -890,6 +1886,18 @@
 "side": "over",
 "week": 11
 },
+"2026_11_TEN_DAL|SU": {
+"edge": null,
+"game_id": "2026_11_TEN_DAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.807,
+"pick": "DAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 11
+},
 "2026_11_TEN_DAL|Total": {
 "edge": 3.6,
 "game_id": "2026_11_TEN_DAL",
@@ -901,6 +1909,18 @@
 "side": "under",
 "week": 11
 },
+"2026_12_ATL_MIN|SU": {
+"edge": null,
+"game_id": "2026_12_ATL_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.619,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
 "2026_12_ATL_MIN|Total": {
 "edge": 3.2,
 "game_id": "2026_12_ATL_MIN",
@@ -910,6 +1930,42 @@
 "pick": "Over 41.5",
 "posted_at": "2026-11-24 22:22",
 "side": "over",
+"week": 12
+},
+"2026_12_BAL_HOU|SU": {
+"edge": null,
+"game_id": "2026_12_BAL_HOU",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.532,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
+"2026_12_CAR_TB|SU": {
+"edge": null,
+"game_id": "2026_12_CAR_TB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.515,
+"pick": "TB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
+"2026_12_CHI_DET|SU": {
+"edge": null,
+"game_id": "2026_12_CHI_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.71,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 12
 },
 "2026_12_CHI_DET|Spread": {
@@ -932,6 +1988,18 @@
 "pick": "Under 54.5",
 "posted_at": "2026-11-17 20:51",
 "side": "under",
+"week": 12
+},
+"2026_12_DEN_PIT|SU": {
+"edge": null,
+"game_id": "2026_12_DEN_PIT",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.52,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 12
 },
 "2026_12_DEN_PIT|Spread": {
@@ -967,6 +2035,18 @@
 "side": "home",
 "week": 12
 },
+"2026_12_GB_LA|SU": {
+"edge": null,
+"game_id": "2026_12_GB_LA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.663,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
 "2026_12_GB_LA|Spread": {
 "edge": 4.8,
 "game_id": "2026_12_GB_LA",
@@ -989,6 +2069,18 @@
 "side": "over",
 "week": 12
 },
+"2026_12_KC_BUF|SU": {
+"edge": null,
+"game_id": "2026_12_KC_BUF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.601,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
 "2026_12_KC_BUF|Total": {
 "edge": 3.8,
 "game_id": "2026_12_KC_BUF",
@@ -998,6 +2090,18 @@
 "pick": "Over 46.5",
 "posted_at": "2026-11-25 21:39",
 "side": "over",
+"week": 12
+},
+"2026_12_LV_CLE|SU": {
+"edge": null,
+"game_id": "2026_12_LV_CLE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.557,
+"pick": "CLE",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 12
 },
 "2026_12_LV_CLE|Spread": {
@@ -1033,6 +2137,18 @@
 "side": "away",
 "week": 12
 },
+"2026_12_NE_LAC|SU": {
+"edge": null,
+"game_id": "2026_12_NE_LAC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.715,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 12
+},
 "2026_12_NE_LAC|Spread": {
 "edge": 6.1,
 "game_id": "2026_12_NE_LAC",
@@ -1053,6 +2169,18 @@
 "pick": "Over 39.5",
 "posted_at": "2026-11-19 20:30",
 "side": "over",
+"week": 12
+},
+"2026_12_NO_CIN|SU": {
+"edge": null,
+"game_id": "2026_12_NO_CIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.773,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 12
 },
 "2026_12_NO_CIN|Spread": {
@@ -1077,6 +2205,18 @@
 "side": "under",
 "week": 12
 },
+"2026_12_NYG_IND|SU": {
+"edge": null,
+"game_id": "2026_12_NYG_IND",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.629,
+"pick": "IND",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
 "2026_12_NYG_IND|Spread": {
 "edge": 3.8,
 "game_id": "2026_12_NYG_IND",
@@ -1086,6 +2226,18 @@
 "pick": "IND +3.5",
 "posted_at": "2026-11-17 20:51",
 "side": "home",
+"week": 12
+},
+"2026_12_NYJ_MIA|SU": {
+"edge": null,
+"game_id": "2026_12_NYJ_MIA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.506,
+"pick": "NYJ",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 12
 },
 "2026_12_NYJ_MIA|Spread": {
@@ -1110,6 +2262,30 @@
 "side": "under",
 "week": 12
 },
+"2026_12_PHI_DAL|SU": {
+"edge": null,
+"game_id": "2026_12_PHI_DAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.567,
+"pick": "DAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
+"2026_12_SEA_SF|SU": {
+"edge": null,
+"game_id": "2026_12_SEA_SF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.597,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
 "2026_12_SEA_SF|Spread": {
 "edge": 3.1,
 "game_id": "2026_12_SEA_SF",
@@ -1132,6 +2308,18 @@
 "side": "under",
 "week": 12
 },
+"2026_12_TEN_JAX|SU": {
+"edge": null,
+"game_id": "2026_12_TEN_JAX",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.915,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 12
+},
 "2026_12_TEN_JAX|Total": {
 "edge": 3.5,
 "game_id": "2026_12_TEN_JAX",
@@ -1141,6 +2329,18 @@
 "pick": "Under 49.5",
 "posted_at": "2026-11-26 21:28",
 "side": "under",
+"week": 12
+},
+"2026_12_WAS_ARI|SU": {
+"edge": null,
+"game_id": "2026_12_WAS_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.508,
+"pick": "ARI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 12
 },
 "2026_12_WAS_ARI|Spread": {
@@ -1165,6 +2365,18 @@
 "side": "over",
 "week": 12
 },
+"2026_13_BUF_NE|SU": {
+"edge": null,
+"game_id": "2026_13_BUF_NE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.501,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 13
+},
 "2026_13_BUF_NE|Spread": {
 "edge": 3.1,
 "game_id": "2026_13_BUF_NE",
@@ -1187,6 +2399,18 @@
 "side": "over",
 "week": 13
 },
+"2026_13_CAR_MIN|SU": {
+"edge": null,
+"game_id": "2026_13_CAR_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.719,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 13
+},
 "2026_13_CAR_MIN|Total": {
 "edge": 3.2,
 "game_id": "2026_13_CAR_MIN",
@@ -1198,6 +2422,18 @@
 "side": "over",
 "week": 13
 },
+"2026_13_CIN_CLE|SU": {
+"edge": null,
+"game_id": "2026_13_CIN_CLE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.682,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 13
+},
 "2026_13_CIN_CLE|Spread": {
 "edge": 3.4,
 "game_id": "2026_13_CIN_CLE",
@@ -1207,6 +2443,18 @@
 "pick": "CIN -7",
 "posted_at": "2026-12-01 01:54",
 "side": "away",
+"week": 13
+},
+"2026_13_DAL_SEA|SU": {
+"edge": null,
+"game_id": "2026_13_DAL_SEA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.766,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 13
 },
 "2026_13_DAL_SEA|Spread": {
@@ -1242,6 +2490,18 @@
 "side": "away",
 "week": 13
 },
+"2026_13_DET_ATL|SU": {
+"edge": null,
+"game_id": "2026_13_DET_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.547,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 13
+},
 "2026_13_DET_ATL|Spread": {
 "edge": 6.6,
 "game_id": "2026_13_DET_ATL",
@@ -1264,6 +2524,30 @@
 "side": "under",
 "week": 13
 },
+"2026_13_GB_NO|SU": {
+"edge": null,
+"game_id": "2026_13_GB_NO",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.657,
+"pick": "GB",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 13
+},
+"2026_13_HOU_PIT|SU": {
+"edge": null,
+"game_id": "2026_13_HOU_PIT",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.561,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 13
+},
 "2026_13_HOU_PIT|Spread": {
 "edge": 5.0,
 "game_id": "2026_13_HOU_PIT",
@@ -1282,8 +2566,20 @@
 "market": "Total",
 "odds": -116.0,
 "pick": "Over 38.5",
-"posted_at": "2026-12-02 22:16",
+"posted_at": "2026-12-02 15:17",
 "side": "over",
+"week": 13
+},
+"2026_13_JAX_CHI|SU": {
+"edge": null,
+"game_id": "2026_13_JAX_CHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.642,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
 "week": 13
 },
 "2026_13_JAX_CHI|Spread": {
@@ -1308,6 +2604,18 @@
 "side": "under",
 "week": 13
 },
+"2026_13_KC_LA|SU": {
+"edge": null,
+"game_id": "2026_13_KC_LA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.549,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 13
+},
 "2026_13_KC_LA|Spread": {
 "edge": 4.7,
 "game_id": "2026_13_KC_LA",
@@ -1330,6 +2638,30 @@
 "side": "over",
 "week": 13
 },
+"2026_13_LAC_TB|SU": {
+"edge": null,
+"game_id": "2026_13_LAC_TB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.621,
+"pick": "TB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 13
+},
+"2026_13_MIA_DEN|SU": {
+"edge": null,
+"game_id": "2026_13_MIA_DEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.807,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 13
+},
 "2026_13_MIA_DEN|Spread": {
 "edge": 3.1,
 "game_id": "2026_13_MIA_DEN",
@@ -1338,6 +2670,18 @@
 "odds": -116.0,
 "pick": "MIA +14.5",
 "posted_at": "2026-11-29 02:02",
+"side": "away",
+"week": 13
+},
+"2026_13_PHI_ARI|SU": {
+"edge": null,
+"game_id": "2026_13_PHI_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.605,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
 "side": "away",
 "week": 13
 },
@@ -1363,6 +2707,30 @@
 "side": "over",
 "week": 13
 },
+"2026_13_SF_NYG|SU": {
+"edge": null,
+"game_id": "2026_13_SF_NYG",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.745,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 13
+},
+"2026_13_WAS_TEN|SU": {
+"edge": null,
+"game_id": "2026_13_WAS_TEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.621,
+"pick": "WAS",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 13
+},
 "2026_13_WAS_TEN|Total": {
 "edge": 6.0,
 "game_id": "2026_13_WAS_TEN",
@@ -1373,6 +2741,42 @@
 "posted_at": "2026-11-30 02:42",
 "side": "under",
 "week": 13
+},
+"2026_14_ATL_CLE|SU": {
+"edge": null,
+"game_id": "2026_14_ATL_CLE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.634,
+"pick": "ATL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 14
+},
+"2026_14_BUF_GB|SU": {
+"edge": null,
+"game_id": "2026_14_BUF_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.575,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 14
+},
+"2026_14_CHI_MIA|SU": {
+"edge": null,
+"game_id": "2026_14_CHI_MIA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.621,
+"pick": "CHI",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 14
 },
 "2026_14_CHI_MIA|Spread": {
 "edge": 4.4,
@@ -1396,6 +2800,30 @@
 "side": "under",
 "week": 14
 },
+"2026_14_DEN_NYJ|SU": {
+"edge": null,
+"game_id": "2026_14_DEN_NYJ",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.594,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 14
+},
+"2026_14_HOU_WAS|SU": {
+"edge": null,
+"game_id": "2026_14_HOU_WAS",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.597,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 14
+},
 "2026_14_HOU_WAS|Total": {
 "edge": 3.6,
 "game_id": "2026_14_HOU_WAS",
@@ -1405,6 +2833,54 @@
 "pick": "Under 46.5",
 "posted_at": "2026-12-02 10:47",
 "side": "under",
+"week": 14
+},
+"2026_14_IND_PHI|SU": {
+"edge": null,
+"game_id": "2026_14_IND_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.554,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
+"2026_14_KC_CIN|SU": {
+"edge": null,
+"game_id": "2026_14_KC_CIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.531,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 14
+},
+"2026_14_LAC_LV|SU": {
+"edge": null,
+"game_id": "2026_14_LAC_LV",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.628,
+"pick": "LV",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
+"2026_14_LA_SF|SU": {
+"edge": null,
+"game_id": "2026_14_LA_SF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.657,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
 "week": 14
 },
 "2026_14_LA_SF|Spread": {
@@ -1418,6 +2894,18 @@
 "side": "away",
 "week": 14
 },
+"2026_14_MIN_NE|SU": {
+"edge": null,
+"game_id": "2026_14_MIN_NE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.6,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
 "2026_14_MIN_NE|Spread": {
 "edge": 4.3,
 "game_id": "2026_14_MIN_NE",
@@ -1426,6 +2914,18 @@
 "odds": -113.0,
 "pick": "NE +6",
 "posted_at": "2026-12-02 10:47",
+"side": "home",
+"week": 14
+},
+"2026_14_NO_CAR|SU": {
+"edge": null,
+"game_id": "2026_14_NO_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.684,
+"pick": "CAR",
+"posted_at": "2026-10-15 14:56",
 "side": "home",
 "week": 14
 },
@@ -1451,6 +2951,54 @@
 "side": "under",
 "week": 14
 },
+"2026_14_NYG_SEA|SU": {
+"edge": null,
+"game_id": "2026_14_NYG_SEA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.808,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
+"2026_14_PIT_JAX|SU": {
+"edge": null,
+"game_id": "2026_14_PIT_JAX",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.765,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
+"2026_14_TB_BAL|SU": {
+"edge": null,
+"game_id": "2026_14_TB_BAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.766,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
+"2026_14_TEN_DET|SU": {
+"edge": null,
+"game_id": "2026_14_TEN_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.895,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 14
+},
 "2026_14_TEN_DET|Spread": {
 "edge": 3.4,
 "game_id": "2026_14_TEN_DET",
@@ -1461,5 +3009,773 @@
 "posted_at": "2026-12-02 10:47",
 "side": "home",
 "week": 14
+},
+"2026_15_ATL_WAS|SU": {
+"edge": null,
+"game_id": "2026_15_ATL_WAS",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.606,
+"pick": "ATL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_BAL_PIT|SU": {
+"edge": null,
+"game_id": "2026_15_BAL_PIT",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.506,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_CHI_BUF|SU": {
+"edge": null,
+"game_id": "2026_15_CHI_BUF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.763,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_CIN_CAR|SU": {
+"edge": null,
+"game_id": "2026_15_CIN_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.536,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_CLE_NYG|SU": {
+"edge": null,
+"game_id": "2026_15_CLE_NYG",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.661,
+"pick": "NYG",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_DAL_LA|SU": {
+"edge": null,
+"game_id": "2026_15_DAL_LA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.714,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_DEN_LV|SU": {
+"edge": null,
+"game_id": "2026_15_DEN_LV",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.613,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_DET_MIN|SU": {
+"edge": null,
+"game_id": "2026_15_DET_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.575,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_IND_TEN|SU": {
+"edge": null,
+"game_id": "2026_15_IND_TEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.701,
+"pick": "IND",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_JAX_HOU|SU": {
+"edge": null,
+"game_id": "2026_15_JAX_HOU",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.601,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_MIA_GB|SU": {
+"edge": null,
+"game_id": "2026_15_MIA_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.797,
+"pick": "GB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_NE_KC|SU": {
+"edge": null,
+"game_id": "2026_15_NE_KC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.615,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_NO_TB|SU": {
+"edge": null,
+"game_id": "2026_15_NO_TB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.621,
+"pick": "TB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_NYJ_ARI|SU": {
+"edge": null,
+"game_id": "2026_15_NYJ_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.539,
+"pick": "ARI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_SEA_PHI|SU": {
+"edge": null,
+"game_id": "2026_15_SEA_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.645,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_15_SF_LAC|SU": {
+"edge": null,
+"game_id": "2026_15_SF_LAC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.788,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 15
+},
+"2026_16_ARI_NO|SU": {
+"edge": null,
+"game_id": "2026_16_ARI_NO",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.607,
+"pick": "NO",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_BUF_DEN|SU": {
+"edge": null,
+"game_id": "2026_16_BUF_DEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.559,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 16
+},
+"2026_16_CAR_PIT|SU": {
+"edge": null,
+"game_id": "2026_16_CAR_PIT",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.616,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_CIN_IND|SU": {
+"edge": null,
+"game_id": "2026_16_CIN_IND",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.546,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 16
+},
+"2026_16_CLE_BAL|SU": {
+"edge": null,
+"game_id": "2026_16_CLE_BAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.795,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_GB_CHI|SU": {
+"edge": null,
+"game_id": "2026_16_GB_CHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.519,
+"pick": "CHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_HOU_PHI|SU": {
+"edge": null,
+"game_id": "2026_16_HOU_PHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.516,
+"pick": "PHI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_JAX_DAL|SU": {
+"edge": null,
+"game_id": "2026_16_JAX_DAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.665,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 16
+},
+"2026_16_LAC_MIA|SU": {
+"edge": null,
+"game_id": "2026_16_LAC_MIA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.501,
+"pick": "MIA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_LA_SEA|SU": {
+"edge": null,
+"game_id": "2026_16_LA_SEA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.642,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_NE_NYJ|SU": {
+"edge": null,
+"game_id": "2026_16_NE_NYJ",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.672,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 16
+},
+"2026_16_NYG_DET|SU": {
+"edge": null,
+"game_id": "2026_16_NYG_DET",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.775,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_SF_KC|SU": {
+"edge": null,
+"game_id": "2026_16_SF_KC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.515,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 16
+},
+"2026_16_TB_ATL|SU": {
+"edge": null,
+"game_id": "2026_16_TB_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.701,
+"pick": "ATL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_TEN_LV|SU": {
+"edge": null,
+"game_id": "2026_16_TEN_LV",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.756,
+"pick": "LV",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_WAS_MIN|SU": {
+"edge": null,
+"game_id": "2026_16_WAS_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.791,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_17_BAL_CIN|SU": {
+"edge": null,
+"game_id": "2026_17_BAL_CIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.563,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_BUF_MIA|SU": {
+"edge": null,
+"game_id": "2026_17_BUF_MIA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.792,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_DEN_NE|SU": {
+"edge": null,
+"game_id": "2026_17_DEN_NE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.64,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_DET_CHI|SU": {
+"edge": null,
+"game_id": "2026_17_DET_CHI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.571,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_HOU_GB|SU": {
+"edge": null,
+"game_id": "2026_17_HOU_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.595,
+"pick": "GB",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_IND_CLE|SU": {
+"edge": null,
+"game_id": "2026_17_IND_CLE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.564,
+"pick": "IND",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_KC_LAC|SU": {
+"edge": null,
+"game_id": "2026_17_KC_LAC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.728,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_LA_TB|SU": {
+"edge": null,
+"game_id": "2026_17_LA_TB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.677,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_LV_ARI|SU": {
+"edge": null,
+"game_id": "2026_17_LV_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.513,
+"pick": "ARI",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_MIN_NYJ|SU": {
+"edge": null,
+"game_id": "2026_17_MIN_NYJ",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.65,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_NO_ATL|SU": {
+"edge": null,
+"game_id": "2026_17_NO_ATL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.751,
+"pick": "ATL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_NYG_DAL|SU": {
+"edge": null,
+"game_id": "2026_17_NYG_DAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.619,
+"pick": "DAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_PHI_SF|SU": {
+"edge": null,
+"game_id": "2026_17_PHI_SF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.801,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_17_PIT_TEN|SU": {
+"edge": null,
+"game_id": "2026_17_PIT_TEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.74,
+"pick": "PIT",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_SEA_CAR|SU": {
+"edge": null,
+"game_id": "2026_17_SEA_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.652,
+"pick": "SEA",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 17
+},
+"2026_17_WAS_JAX|SU": {
+"edge": null,
+"game_id": "2026_17_WAS_JAX",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.852,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 17
+},
+"2026_18_ATL_CAR|SU": {
+"edge": null,
+"game_id": "2026_18_ATL_CAR",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.507,
+"pick": "CAR",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_CHI_MIN|SU": {
+"edge": null,
+"game_id": "2026_18_CHI_MIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.697,
+"pick": "MIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_CLE_CIN|SU": {
+"edge": null,
+"game_id": "2026_18_CLE_CIN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.808,
+"pick": "CIN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_DAL_WAS|SU": {
+"edge": null,
+"game_id": "2026_18_DAL_WAS",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.525,
+"pick": "DAL",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 18
+},
+"2026_18_DET_GB|SU": {
+"edge": null,
+"game_id": "2026_18_DET_GB",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.515,
+"pick": "DET",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 18
+},
+"2026_18_JAX_IND|SU": {
+"edge": null,
+"game_id": "2026_18_JAX_IND",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.675,
+"pick": "JAX",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 18
+},
+"2026_18_LAC_DEN|SU": {
+"edge": null,
+"game_id": "2026_18_LAC_DEN",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.755,
+"pick": "DEN",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_LV_KC|SU": {
+"edge": null,
+"game_id": "2026_18_LV_KC",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.827,
+"pick": "KC",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_MIA_NE|SU": {
+"edge": null,
+"game_id": "2026_18_MIA_NE",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.84,
+"pick": "NE",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_NYJ_BUF|SU": {
+"edge": null,
+"game_id": "2026_18_NYJ_BUF",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.837,
+"pick": "BUF",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_PHI_NYG|SU": {
+"edge": null,
+"game_id": "2026_18_PHI_NYG",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.529,
+"pick": "NYG",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_PIT_BAL|SU": {
+"edge": null,
+"game_id": "2026_18_PIT_BAL",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.652,
+"pick": "BAL",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_SEA_LA|SU": {
+"edge": null,
+"game_id": "2026_18_SEA_LA",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.521,
+"pick": "LA",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_SF_ARI|SU": {
+"edge": null,
+"game_id": "2026_18_SF_ARI",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.811,
+"pick": "SF",
+"posted_at": "2026-10-15 14:56",
+"side": "away",
+"week": 18
+},
+"2026_18_TB_NO|SU": {
+"edge": null,
+"game_id": "2026_18_TB_NO",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.518,
+"pick": "NO",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
+},
+"2026_18_TEN_HOU|SU": {
+"edge": null,
+"game_id": "2026_18_TEN_HOU",
+"line": null,
+"market": "SU",
+"odds": null,
+"p": 0.844,
+"pick": "HOU",
+"posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 18
 }
 }

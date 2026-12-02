@@ -368,10 +368,12 @@ function pageRecord() {
   const by = m => { const r = rows.filter(x => x.b.market === m); return {w: r.filter(x => x.b.result === 'W').length, l: r.filter(x => x.b.result === 'L').length, p: r.filter(x => x.b.result === 'P').length,
     u: r.reduce((s, x) => s + (x.b.result === 'W' ? payout(x.b.odds) : x.b.result === 'L' ? -1 : 0), 0)}; };
   const mk = ['Spread', 'Total', 'Moneyline'].map(m => [m, by(m)]), tu = mk.reduce((s, [, x]) => s + x.u, 0);
-  const wins = ML.games.filter(g => g.final && g.home_score !== g.away_score), su = wins.filter(g => (g.home_score > g.away_score) === (g.p_home >= .5)).length;
+  const RS = ML.record_su, wins = ML.games.filter(g => g.final && g.home_score !== g.away_score);
+  const su = RS ? RS.w : wins.filter(g => (g.home_score > g.away_score) === (g.p_home >= .5)).length, suN = RS ? RS.w + RS.l : wins.length;
   $('#app').innerHTML = `<div class="head"><div><div class="eyebrow">Live test · out of sample</div><h2>${ML.season} record</h2><p>Every play the site flagged${firstWk ? ` since Week ${firstWk}` : ''}, graded exactly as it was first posted — same pick, line and price — against the final score. Model updates never change past results.</p></div></div>
-    <div class="kpis"><div><b class="num">${su}–${wins.length - su}</b><small>winners picked straight up</small><em>${pct(su / (wins.length || 1), 1)}</em></div>${mk.map(([m, x]) => `<div><b class="num">${x.w}–${x.l}${x.p ? '–' + x.p : ''}</b><small>${m} plays</small><em class="${x.u >= 0 ? 'pos' : 'neg'}">${money(x.u * stake)} at $${stake}</em>${x.w + x.l ? `<small class="ci">${ci(x.w, x.w + x.l)}</small>` : ''}</div>`).join('')}<div><b class="num ${tu >= 0 ? 'pos' : 'neg'}">${money(tu * stake)}</b><small>net at $${stake}/play</small></div></div>
+    <div class="kpis"><div><b class="num">${su}–${suN - su}</b><small>winners picked straight up</small><em>${pct(su / (suN || 1), 1)}</em></div>${mk.map(([m, x]) => `<div><b class="num">${x.w}–${x.l}${x.p ? '–' + x.p : ''}</b><small>${m} plays</small><em class="${x.u >= 0 ? 'pos' : 'neg'}">${money(x.u * stake)} at $${stake}</em>${x.w + x.l ? `<small class="ci">${ci(x.w, x.w + x.l)}</small>` : ''}</div>`).join('')}<div><b class="num ${tu >= 0 ? 'pos' : 'neg'}">${money(tu * stake)}</b><small>net at $${stake}/play</small></div></div>
     ${clvCard()}
+    ${simCard()}
     <div class="card"><h3>Graded plays</h3><div class="tbl"><table><thead><tr><th>Wk</th><th>Game</th><th>Play</th><th class="n">Odds</th><th class="n">Edge</th><th>Final</th><th>Result</th><th class="n">Profit</th></tr></thead><tbody>
       ${rows.map(({g, b}) => { const p = b.result === 'W' ? stake * payout(b.odds) : b.result === 'L' ? -stake : 0;
         return `<tr onclick="location.hash='#/game/${g.id}'" style="cursor:pointer"><td class="rk">${g.week}</td><td>${g.away} @ ${g.home}</td><td><b>${esc(b.pick)}</b></td><td class="n num">${odds(b.odds)}</td><td class="n num">${b.edge.toFixed(1)}${b.unit === '%' ? '%' : ''}</td><td class="num">${g.away_score}–${g.home_score}</td><td><span class="pill ${b.result.toLowerCase()}">${{W: 'Won', L: 'Lost', P: 'Push'}[b.result]}</span></td><td class="n num ${p >= 0 ? 'pos' : 'neg'}">${money(p)}</td></tr>`; }).join('') || '<tr><td colspan="8" class="empty">No graded plays yet.</td></tr>'}
@@ -388,6 +390,20 @@ function splitCard() {
   return `<div class="card"><h3>Tuning seasons vs untouched seasons</h3><p class="sub">Model settings were only ever tuned on ${t.seasons}. ${h.seasons} was never used to make a decision, so it's the honest estimate of how the model does going forward. Break-even against the spread at −110 is 52.4%.</p>
     <div class="body tbl"><table><thead><tr><th>Measure</th><th class="n">${t.seasons} (tuned)</th><th class="n">${h.seasons} (holdout)</th></tr></thead><tbody>
     ${rows.map(([n, f]) => `<tr><td>${n}</td><td class="n num">${f(t)}</td><td class="n num">${f(h)}</td></tr>`).join('')}</tbody></table></div></div>`;
+}
+
+function simCard() {
+  const S = ML.season_sim; if (!S || !S.weeks.length) return '';
+  const M = ['Spread', 'Total', 'Moneyline'], rec = x => `${x.w}–${x.l}${x.p ? '–' + x.p : ''}`;
+  const u = x => `<span class="${x.units >= 0 ? 'pos' : 'neg'}">${money(x.units * stake)}</span>`;
+  const net = w => M.reduce((a, m) => a + w[m].units, 0), T = S.total;
+  return `<div class="card"><h3>Hindsight test: today's model, full ${ML.season} season</h3><p class="sub">What the <i>current</i> model would have done if it had run from Week 1. It only knows seasons before ${ML.season} plus games played before each kickoff, but it's graded at closing lines and with today's settings, so it is not the real record above — treat it as a what-if.</p>
+    <div class="kpis" style="margin:0 16px 12px"><div><b class="num">${rec(T.SU)}</b><small>straight up</small><em>${pct(T.SU.w / ((T.SU.w + T.SU.l) || 1), 1)}</em></div>
+      ${M.map(m => `<div><b class="num">${rec(T[m])}</b><small>${m} plays</small><em>${u(T[m])} at $${stake}</em>${T[m].w + T[m].l ? `<small class="ci">${ci(T[m].w, T[m].w + T[m].l)}</small>` : ''}</div>`).join('')}
+      <div><b class="num ${net(T) >= 0 ? 'pos' : 'neg'}">${money(net(T) * stake)}</b><small>net at $${stake}/play</small></div></div>
+    <div class="tbl" style="padding:0 16px 14px"><table><thead><tr><th>Wk</th><th class="n">Straight up</th>${M.map(m => `<th class="n">${m}</th>`).join('')}<th class="n">Net</th></tr></thead><tbody>
+      ${S.weeks.slice().reverse().map(w => `<tr><td class="rk">${w.week}</td><td class="n num">${rec(w.SU)}</td>${M.map(m => `<td class="n num">${w[m].w + w[m].l + w[m].p ? rec(w[m]) + ' · ' + u(w[m]) : '—'}</td>`).join('')}<td class="n num ${net(w) >= 0 ? 'pos' : 'neg'}">${money(net(w) * stake)}</td></tr>`).join('')}
+    </tbody></table></div></div>`;
 }
 
 function clvCard() {

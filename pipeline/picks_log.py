@@ -50,6 +50,14 @@ def update(log: dict, cards: list, when: str) -> int:
     for c in cards:
         if c.get("final"):
             continue
+        # straight-up winner pick for every game, frozen at first posting
+        if c.get("p_home") is not None and f"{c['id']}|SU" not in log:
+            home = c["p_home"] >= 0.5
+            log[f"{c['id']}|SU"] = {"game_id": c["id"], "week": c["week"], "market": "SU", "posted_at": when,
+                                    "pick": c["home"] if home else c["away"], "side": "home" if home else "away",
+                                    "p": round(c["p_home"] if home else 1 - c["p_home"], 3), "line": None,
+                                    "odds": None, "edge": None}
+            added += 1
         for b in c.get("bets", []):
             if b.get("edge") is None or b["edge"] < THR.get(b["market"], 1e9):
                 continue
@@ -96,6 +104,8 @@ def clv(log: dict, games: pd.DataFrame) -> dict:
             continue
         x = g.loc[e["game_id"]]
         v, close = None, None
+        if e["market"] == "SU":
+            continue
         if e["market"] == "Spread" and pd.notna(x.spread_line):
             close = -x.spread_line if e["side"] == "home" else x.spread_line   # in the bettor's terms, e.g. -3
             v = e["line"] - close                       # got -2.5, closed -3.5 -> +1.0
@@ -139,6 +149,11 @@ def graded(log: dict, games: pd.DataFrame) -> list:
         if pd.isna(x.result):
             continue
         res = None
+        if e["market"] == "SU":
+            res = "P" if x.result == 0 else ("W" if (x.result > 0) == (e["side"] == "home") else "L")
+            out.append({"id": e["game_id"], "week": int(e["week"]), "day": str(x.gameday)[:10], "market": "SU",
+                        "pick": e["pick"], "p": e["p"], "result": res, "posted_at": e["posted_at"]})
+            continue
         if e["market"] == "Spread":
             m = x.result if e["side"] == "home" else -x.result     # margin of the team we took
             v = m + e["line"]

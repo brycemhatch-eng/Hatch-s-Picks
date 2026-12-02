@@ -230,7 +230,11 @@ def main():
     gms = pd.read_parquet(ROOT / "data" / "games.parquet")
     out["clv"] = picks_log.clv(log, gms)
     # the season record is graded on the frozen posted plays, so it never shifts when the model changes
-    out["record"] = picks_log.graded(log, gms)
+    allg = picks_log.graded(log, gms)
+    out["record"] = [q for q in allg if q["market"] != "SU"]
+    su = [q for q in allg if q["market"] == "SU"]
+    out["record_su"] = {"w": sum(q["result"] == "W" for q in su), "l": sum(q["result"] == "L" for q in su),
+                        "first_week": min((q["week"] for q in su), default=None)}
     rec = {}
     for mk in ("Spread", "Total", "Moneyline"):
         z = [q for q in out["record"] if q["market"] == mk]
@@ -238,6 +242,30 @@ def main():
                    "p": sum(q["result"] == "P" for q in z), "units": round(sum(q["units"] for q in z), 2)}
     out["ytd"] = rec
     print(f"record (posted plays): {rec}")
+
+    # ---- hindsight test: TODAY's model over every 2026 game (trained only on 2025 and earlier, pre-game
+    #      features, graded at nflverse closing lines). Not what was posted; shows how the current model would have done.
+    thr = {"Spread": 3, "Total": 3, "Moneyline": 5}
+    wk = {}
+    for c in cards:
+        if not c["final"]:
+            continue
+        w = wk.setdefault(c["week"], {"week": c["week"], **{m: {"w": 0, "l": 0, "p": 0, "units": 0.0} for m in (*thr, "SU")}})
+        if c["home_score"] != c["away_score"] and c["p_home"] is not None:
+            w["SU"]["w" if (c["home_score"] > c["away_score"]) == (c["p_home"] >= .5) else "l"] += 1
+        for b in c["bets"]:
+            if b["edge"] is None or b["edge"] < thr[b["market"]] or "result" not in b:
+                continue
+            x = w[b["market"]]
+            x[{"W": "w", "L": "l", "P": "p"}[b["result"]]] += 1
+            x["units"] += 0 if b["result"] == "P" else (float(payout(b["odds"])) if b["result"] == "W" else -1)
+    weeks = [wk[k] for k in sorted(wk)]
+    tot = {m: {k: sum(w[m][k] for w in weeks) for k in ("w", "l", "p", "units")} for m in (*thr, "SU")}
+    for d in [w for w in weeks] + [tot]:
+        for m in (*thr, "SU"):
+            d[m]["units"] = round(d[m]["units"], 2)
+    out["season_sim"] = {"weeks": weeks, "total": tot}
+    print(f"hindsight 2026 (current model): {tot}")
     print(f"picks log: {len(log)} plays ({n_new} new); CLV {out['clv']['summary']}")
 
     # ---- line shopping: model vs every sportsbook's own line and price -----------------------------
