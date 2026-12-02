@@ -14,6 +14,7 @@ Vegas lines are never model inputs, only used for evaluation.
 from __future__ import annotations
 
 import json
+import os as _os
 import warnings
 from pathlib import Path
 
@@ -26,6 +27,9 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 warnings.filterwarnings("ignore")
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from evaluate import TUNE_END, score, wilson  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 DATA, OUT = ROOT / "data", ROOT / "output"
 OUT.mkdir(exist_ok=True)
@@ -63,6 +67,12 @@ def feature_frame(t: pd.DataFrame) -> pd.DataFrame:
     X["inj_off"], X["inj_def"], X["inj_qb"] = t.inj_off, t.inj_def, t.inj_qb
     X["opp_inj_off"], X["opp_inj_def"], X["opp_inj_qb"] = t.opp_inj_off, t.opp_inj_def, t.opp_inj_qb
     X["inj_known"] = t.inj_off.notna().astype(int)
+    if _os.environ.get("EXTRA_FEATS", "1") == "0":
+        return X
+    for c in ("ol", "skill", "front", "db"):            # injuries by position group (2012+)
+        X[f"inj_{c}"], X[f"opp_inj_{c}"] = t[f"inj_{c}"], t[f"opp_inj_{c}"]
+    X["coach_new"], X["opp_coach_new"] = t.coach_new, t.opp_coach_new
+    X["home_hfa"] = t.is_home * t.hfa_pts               # home edge scaled by the recent league-wide home margin
     return X
 
 
@@ -79,7 +89,7 @@ def fit_predict(train: pd.DataFrame, test: pd.DataFrame):
     w = float(_os.environ.get("RECENCY", "0.92")) ** (train.season.max() - train.season)          # recent seasons weigh more
     lin_cols = [c for c in Xtr.columns if c not in ("season", "off_proe", "oppdef_proe")]
     med = Xtr[lin_cols].median().fillna(0)
-    ridge = make_pipeline(StandardScaler(), Ridge(alpha=30.0))
+    ridge = make_pipeline(StandardScaler(), Ridge(alpha=float(_os.environ.get("RIDGE_ALPHA", "30"))))
     ridge.fit(Xtr[lin_cols].fillna(med), ytr, ridge__sample_weight=w)
     gbm = lgb.LGBMRegressor(**LGB_PARAMS)
     gbm.fit(Xtr, ytr, sample_weight=w)
@@ -177,6 +187,7 @@ def run() -> dict:
         pnl = np.where(push, 0, np.where(won, payout(odds), -1))
         s = sel
         rows.append({"market": "Spread", "edge": f"≥{thr} pts", "bets": int(s.sum()),
+                     "ci95": wilson(int(won[s & ~push].sum()), int((s & ~push).sum())),
                      "win_pct": round(float(won[s & ~push].mean()), 4) if s.sum() else None,
                      "units": round(float(pnl[s].sum()), 1), "roi": round(float(pnl[s].mean()), 4) if s.sum() else None})
         # totals
@@ -190,6 +201,7 @@ def run() -> dict:
         pnl = np.where(push, 0, np.where(won, payout(odds), -1))
         s = sel
         rows.append({"market": "Total", "edge": f"≥{thr} pts", "bets": int(s.sum()),
+                     "ci95": wilson(int(won[s & ~push].sum()), int((s & ~push).sum())),
                      "win_pct": round(float(won[s & ~push].mean()), 4) if s.sum() else None,
                      "units": round(float(pnl[s].sum()), 1), "roi": round(float(pnl[s].mean()), 4) if s.sum() else None})
     mb = bt[bt.mkt_home.notna()]
@@ -202,6 +214,7 @@ def run() -> dict:
         odds = np.where(pick_home, mb.home_moneyline, mb.away_moneyline)
         pnl = np.where(won, payout(odds), -1)
         rows.append({"market": "Moneyline", "edge": f"≥{int(thr*100)}%", "bets": int(sel.sum()),
+                     "ci95": wilson(int(won[sel].sum()), int(sel.sum())),
                      "win_pct": round(float(won[sel].mean()), 4), "units": round(float(pnl[sel].sum()), 1),
                      "roi": round(float(pnl[sel].mean()), 4)})
     backtest = pd.DataFrame(rows)
@@ -220,7 +233,10 @@ def run() -> dict:
     backtest.to_csv(OUT / "backtest.csv", index=False)
     imp = (importance / importance.sum()).sort_values(ascending=False)
     out = {"metrics": metrics, "backtest": backtest.to_dict("records"), "ats_by_season": by_season.to_dict("records"),
-           "importance": imp.round(4).head(20).to_dict()}
+           "importance": imp.round(4).head(20).to_dict(),
+           # settings were only ever tuned on the first period; the second is a clean holdout
+           "split": {"tune": {"seasons": f"{FIRST_TEST}-{TUNE_END}", **score(ev_all[ev_all.season <= TUNE_END])},
+                     "holdout": {"seasons": f"{TUNE_END + 1}-{current - 1}", **score(ev_all[ev_all.season > TUNE_END])}}}
     (OUT / "report.json").write_text(json.dumps(out, indent=2))
     return out
 

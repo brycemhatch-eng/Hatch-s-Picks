@@ -1,7 +1,10 @@
 """Turn the walk-forward model output into ml.json for the Gridiron ML dashboard.
 
 Edge probabilities are *calibrated on the out-of-sample backtest*, not taken from the raw model:
-  - spread / total: logistic fit of "pick won" on the size of the model-vs-line gap
+  - spread: logistic fit of "pick won" on the gap, then KEY-NUMBER adjusted: the value of getting
+    -2.5 instead of -3 (or the risk of a push at -3) comes from the historical distribution of final
+    margins, so the line shop prices each book's own half-point correctly.
+  - total: logistic fit of "pick won" on the size of the model-vs-line gap
   - moneyline: logistic fit of home win on logit(market) + logit(model)
 so the EV numbers reflect how often edges of that size actually cashed 2006-2025.
 """
@@ -12,6 +15,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegression
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output"
@@ -26,6 +31,40 @@ def american_prob(o):
 def payout(o):
     o = np.asarray(o, float)
     return np.where(o > 0, o / 100, 100 / -o)
+
+
+class KeySpread:
+    """Half-point value from key numbers. NFL margins pile up on 3, 7, 10, 6, 14..., so moving from -2.5 to -3
+    or -3.5 is worth far more than moving from -5 to -5.5. The model's edge itself still comes from the
+    backtest calibration (how often gaps of this size cashed); this class only prices the difference
+    between the consensus line and whatever line a given book offers, plus the chance of a push."""
+
+    def __init__(self, games: pd.DataFrame, bw: float = 0.75):
+        g = games[games.result.notna() & games.spread_line.notna()]
+        self.S, self.R, self.bw = g.spread_line.to_numpy(float), g.result.to_numpy(float), bw
+
+    def probs(self, mu, line):
+        """P(home covers), P(push) for a game the market prices at mu (nfldata convention: expected home
+        margin; home covers if result > line), from historical games with a closing spread near mu."""
+        w = np.exp(-0.5 * ((self.S - mu) / self.bw) ** 2)
+        tw = w.sum()
+        return float((w * (self.R > line)).sum() / tw), float((w * (self.R == line)).sum() / tw)
+
+    def side(self, p_cal, consensus, line, home):
+        """(p_win, p_push) betting home (home=True) or away at `line`, given p_cal = calibrated win prob
+        (pushes excluded) at the consensus line."""
+        hw_c, pp_c = self.probs(consensus, consensus)
+        hw_l, pp_l = self.probs(consensus, line)
+        if home:
+            shift = hw_l - hw_c
+        else:
+            shift = (1 - hw_l - pp_l) - (1 - hw_c - pp_c)
+        pw = float(np.clip(p_cal * (1 - pp_c) + shift, 0.01, 0.99 - pp_l))
+        return pw, pp_l
+
+
+def ev_push(p_win, p_push, odds):
+    return 100 * (p_win * float(payout(odds)) - (1 - p_win - p_push))
 
 
 def logit(p):
@@ -53,6 +92,7 @@ def main():
     gap = (sp.pred_margin - sp.spread_line).abs().to_numpy()
     won = np.where(sp.pred_margin > sp.spread_line, sp.result > sp.spread_line, sp.result < sp.spread_line)
     cal_sp = LogisticRegression().fit(gap.reshape(-1, 1), won.astype(int))
+    key = KeySpread(pd.read_parquet(ROOT / "data" / "games.parquet"))
 
     to = hist[(hist.total != hist.total_line)]
     gap_t = (to.pred_total - to.total_line).abs().to_numpy()
@@ -118,13 +158,14 @@ def main():
         }
         if pd.notna(e_sp) and abs(e_sp) >= 0.5:
             home = e_sp > 0
-            p = float(cal_sp.predict_proba([[abs(e_sp)]])[0, 1])
+            pw, pp = key.side(float(cal_sp.predict_proba([[abs(e_sp)]])[0, 1]), sl, sl, home)
+            p = pw / (1 - pp)                                   # win prob, excluding pushes
             odds = g.home_spread_odds if home else g.away_spread_odds
             team = g.home_team if home else g.away_team
             line = sl if home else -sl  # nfldata spread_line = expected home margin; bet line is minus that for the home side
             o["bets"].append({"market": "Spread", "pick": f"{team} {(-line):+g}" if line else f"{team} PK", "edge": r(abs(e_sp)),
-                              "unit": "pts", "prob": r(p, 3), "odds": r(odds, 0),
-                              "ev": r(100 * (p * float(payout(odds)) - (1 - p)), 1)})
+                              "unit": "pts", "prob": r(p, 3), "push": r(pp, 3), "odds": r(odds, 0),
+                              "ev": r(ev_push(pw, pp, odds), 1)})
             if o["final"]:
                 cov = np.sign(g.result - sl)
                 o["bets"][-1]["result"] = "P" if cov == 0 else ("W" if (cov > 0) == home else "L")
@@ -174,13 +215,21 @@ def main():
         "data_through": str(done.gameday.max())[:10],
         "train_games": int(pd.read_parquet(ROOT / "data" / "games.parquet").query("is_final").shape[0]), "first_season": 1999,
         "metrics": rep["metrics"], "backtest": rep["backtest"], "ats_by_season": rep["ats_by_season"],
-        "importance": rep["importance"], "calibration": calib, "curve": curve,
+        "importance": rep["importance"], "split": rep.get("split"), "calibration": calib, "curve": curve,
         "edge_curve": {
             "spread": [{"edge": e, "prob": r(cal_sp.predict_proba([[e]])[0, 1], 3)} for e in range(0, 9)],
             "total": [{"edge": e, "prob": r(cal_to.predict_proba([[e]])[0, 1], 3)} for e in range(0, 9)],
         },
         "games": cards, "ytd": ytd,
     }
+    # ---- closing line value: did the market move toward our flagged plays after we posted them? --------
+    import picks_log  # noqa: E402  (same folder)
+    log = picks_log.load()
+    n_new = picks_log.update(log, cards, datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"))
+    picks_log.save(log)
+    out["clv"] = picks_log.clv(log, pd.read_parquet(ROOT / "data" / "games.parquet"))
+    print(f"picks log: {len(log)} plays ({n_new} new); CLV {out['clv']['summary']}")
+
     # ---- line shopping: model vs every sportsbook's own line and price -----------------------------
     bo_path = ROOT / "raw" / "book_odds.json"
     if bo_path.exists():
@@ -197,11 +246,16 @@ def main():
                 home = e > 0
                 price = row["home_sp_price"] if home else row["away_sp_price"]
                 line = row["home_spread"] if home else -row["home_spread"]
-                p = float(cal_sp.predict_proba([[abs(e)]])[0, 1])
+                vegas = g.spread_line if pd.notna(g.spread_line) else -row["home_spread"]
+                gap_c = g.pred_margin - vegas                                   # model edge vs consensus...
+                p_cal = float(cal_sp.predict_proba([[abs(gap_c)]])[0, 1])
+                p_cal = p_cal if (gap_c > 0) == home else 1 - p_cal
+                pw, pp = key.side(p_cal, vegas, -row["home_spread"], home)      # ...priced at this book's line
+                p = pw / (1 - pp)
                 shop.append({"game": row["game"], "week": int(g.week), "day": str(g.gameday)[:10], "market": "Spread",
                              "side": h if home else a, "pick": f"{h if home else a} {line:+g}" if line else f"{h if home else a} PK",
                              "line": line, "book": row["book"], "price": price, "edge": r(abs(e)), "prob": r(p, 3),
-                             "ev": r(100 * (p * float(payout(price)) - (1 - p)), 1)})
+                             "push": r(pp, 3), "ev": r(ev_push(pw, pp, price), 1)})
             if row.get("total") is not None:
                 e = g.pred_total - row["total"]
                 over = e > 0

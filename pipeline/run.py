@@ -1,5 +1,5 @@
 """One command to refresh Hatch's Picks:
-sportsbook odds (The Odds API) -> download missing seasons + always the current season (nflverse)
+sportsbook odds (The Odds API) -> weather forecast (Open-Meteo) -> download missing seasons + always the current season (nflverse)
 -> features -> walk-forward model -> export -> website data in docs/data.
 
     python3 pipeline/run.py            # daily refresh
@@ -54,6 +54,6 @@ if __name__ == "__main__":
         (ROOT / d).mkdir(parents=True, exist_ok=True)
     print("== download")
     download("--all" in sys.argv)
-    for s in ("odds.py", "features.py", "model.py", "export.py", "site_export.py"):
+    for s in ("odds.py", "weather.py", "features.py", "model.py", "export.py", "site_export.py"):
         step(s)
     print("\nDone -> docs/data")

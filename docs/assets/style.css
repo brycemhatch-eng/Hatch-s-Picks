@@ -290,3 +290,5 @@ tr.picked td{background:var(--accent-soft)!important}
   .imp div{grid-template-columns:120px 1fr 46px}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.kpis small.ci{opacity:.75;font-size:11px}

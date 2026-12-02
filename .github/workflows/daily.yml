@@ -51,5 +51,6 @@ jobs:
           mkdir -p raw/odds_history
           cp raw/book_odds.json "raw/odds_history/$(date -u +%Y-%m-%dT%H%M).json" || true
           git add docs/data raw/book_odds.json raw/odds_history
+          for f in raw/picks_log.json raw/forecast.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet && echo "No changes" || git commit -m "Daily refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
           git push

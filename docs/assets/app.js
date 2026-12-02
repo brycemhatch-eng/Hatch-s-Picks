@@ -7,6 +7,9 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '
 const pct = (x, d = 0) => x == null ? '—' : (100 * x).toFixed(d) + '%';
 const sgn = (x, d = 1) => x == null ? '—' : (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(d);
 const odds = o => o == null ? '—' : (o > 0 ? '+' + o : '−' + Math.abs(o));
+// 95% range for a win rate (Wilson interval): how much of a record could just be luck
+const wilson = (w, n) => { if (!n) return null; const z = 1.96, p = w / n, d = 1 + z * z / n, c = (p + z * z / (2 * n)) / d, h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d; return [c - h, c + h]; };
+const ci = (w, n) => { const r = wilson(w, n); return r ? `95% range ${pct(r[0], 0)}–${pct(r[1], 0)}` : ''; };
 const money = x => (x < 0 ? '−$' : '+$') + Math.abs(x).toFixed(Math.abs(x) < 10 ? 2 : 0);
 const payout = o => o > 0 ? o / 100 : 100 / -o;
 const THR = {Spread: 3, Total: 3, Moneyline: 5};
@@ -363,11 +366,38 @@ function pageRecord() {
   const mk = ['Spread', 'Total', 'Moneyline'].map(m => [m, by(m)]), tu = mk.reduce((s, [, x]) => s + x.u, 0);
   const wins = ML.games.filter(g => g.final && g.home_score !== g.away_score), su = wins.filter(g => (g.home_score > g.away_score) === (g.p_home >= .5)).length;
   $('#app').innerHTML = `<div class="head"><div><div class="eyebrow">Live test · out of sample</div><h2>${ML.season} record</h2><p>Every play the model flagged this season, graded against the final score. The model only saw games played before each kickoff.</p></div></div>
-    <div class="kpis"><div><b class="num">${su}–${wins.length - su}</b><small>winners picked straight up</small><em>${pct(su / (wins.length || 1), 1)}</em></div>${mk.map(([m, x]) => `<div><b class="num">${x.w}–${x.l}${x.p ? '–' + x.p : ''}</b><small>${m} plays</small><em class="${x.u >= 0 ? 'pos' : 'neg'}">${money(x.u * stake)} at $${stake}</em></div>`).join('')}<div><b class="num ${tu >= 0 ? 'pos' : 'neg'}">${money(tu * stake)}</b><small>net at $${stake}/play</small></div></div>
+    <div class="kpis"><div><b class="num">${su}–${wins.length - su}</b><small>winners picked straight up</small><em>${pct(su / (wins.length || 1), 1)}</em></div>${mk.map(([m, x]) => `<div><b class="num">${x.w}–${x.l}${x.p ? '–' + x.p : ''}</b><small>${m} plays</small><em class="${x.u >= 0 ? 'pos' : 'neg'}">${money(x.u * stake)} at $${stake}</em>${x.w + x.l ? `<small class="ci">${ci(x.w, x.w + x.l)}</small>` : ''}</div>`).join('')}<div><b class="num ${tu >= 0 ? 'pos' : 'neg'}">${money(tu * stake)}</b><small>net at $${stake}/play</small></div></div>
+    ${clvCard()}
     <div class="card"><h3>Graded plays</h3><div class="tbl"><table><thead><tr><th>Wk</th><th>Game</th><th>Play</th><th class="n">Odds</th><th class="n">Edge</th><th>Final</th><th>Result</th><th class="n">Profit</th></tr></thead><tbody>
       ${rows.map(({g, b}) => { const p = b.result === 'W' ? stake * payout(b.odds) : b.result === 'L' ? -stake : 0;
         return `<tr onclick="location.hash='#/game/${g.id}'" style="cursor:pointer"><td class="rk">${g.week}</td><td>${g.away} @ ${g.home}</td><td><b>${esc(b.pick)}</b></td><td class="n num">${odds(b.odds)}</td><td class="n num">${b.edge.toFixed(1)}${b.unit === '%' ? '%' : ''}</td><td class="num">${g.away_score}–${g.home_score}</td><td><span class="pill ${b.result.toLowerCase()}">${{W: 'Won', L: 'Lost', P: 'Push'}[b.result]}</span></td><td class="n num ${p >= 0 ? 'pos' : 'neg'}">${money(p)}</td></tr>`; }).join('') || '<tr><td colspan="8" class="empty">No graded plays yet.</td></tr>'}
     </tbody></table></div></div>${foot()}`;
+}
+
+function splitCard() {
+  const S = ML.split; if (!S) return '';
+  const t = S.tune, h = S.holdout, rate = x => x && x.pct != null ? `${pct(x.pct, 1)} <small>(${x.n.toLocaleString()})</small><br><small class="ci">${x.ci95 ? `95% range ${pct(x.ci95[0], 0)}–${pct(x.ci95[1], 0)}` : ''}</small>` : '—';
+  const rows = [['Avg margin miss (model / Vegas)', x => `${x.margin_mae.toFixed(2)} / ${x.vegas_margin_mae.toFixed(2)}`],
+    ['Avg total miss (model / Vegas)', x => `${x.total_mae.toFixed(2)} / ${x.vegas_total_mae.toFixed(2)}`],
+    ['Brier score (model / Vegas)', x => `${x.brier.toFixed(4)} / ${x.vegas_brier.toFixed(4)}`],
+    ['Spread, 3+ pt edges', x => rate(x['ats_3+'])], ['Totals, 3+ pt edges', x => rate(x['ou_3+'])]];
+  return `<div class="card"><h3>Tuning seasons vs untouched seasons</h3><p class="sub">Model settings were only ever tuned on ${t.seasons}. ${h.seasons} was never used to make a decision, so it's the honest estimate of how the model does going forward. Break-even against the spread at −110 is 52.4%.</p>
+    <div class="body tbl"><table><thead><tr><th>Measure</th><th class="n">${t.seasons} (tuned)</th><th class="n">${h.seasons} (holdout)</th></tr></thead><tbody>
+    ${rows.map(([n, f]) => `<tr><td>${n}</td><td class="n num">${f(t)}</td><td class="n num">${f(h)}</td></tr>`).join('')}</tbody></table></div></div>`;
+}
+
+function clvCard() {
+  const C = ML.clv; if (!C || !C.rows || !C.rows.length) return '';
+  const S = C.summary, f = (v, u) => u === '%' ? sgn(v, 1) + '%' : sgn(v, 2) + ' pts';
+  const rows = [...C.rows].sort((a, b) => b.week - a.week || a.game_id.localeCompare(b.game_id));
+  const shown = r => r.market === 'Moneyline' ? odds(r.posted) : (r.market === 'Spread' && r.posted > 0 ? '+' : '') + r.posted;
+  const closed = r => r.market === 'Moneyline' ? odds(r.close) : (r.market === 'Spread' && r.close > 0 ? '+' : '') + r.close;
+  return `<div class="card"><h3>Closing line value</h3><p class="sub">Did the line move toward our play between when the site first posted it and kickoff? Sharp money moving our way is the quickest honest sign of a real edge — it settles in a few hundred bets, while win–loss records need thousands.</p>
+    <div class="kpis" style="margin:0 16px 12px">${['Spread', 'Total', 'Moneyline'].filter(m => S[m]).map(m => { const x = S[m];
+      return `<div><b class="num ${x.avg >= 0 ? 'pos' : 'neg'}">${f(x.avg, x.unit)}</b><small>avg ${m.toLowerCase()} CLV · ${x.n} plays${x.n < 30 ? ' (small sample)' : ''}</small><em>beat the close ${pct(x.beat, 0)} · same ${pct(x.same, 0)}</em></div>`; }).join('')}</div>
+    <details style="padding:0 16px 14px"><summary>Every logged play</summary><div class="tbl" style="max-height:420px"><table><thead><tr><th>Wk</th><th>Play</th><th>Posted</th><th class="n">Posted line</th><th class="n">Close</th><th class="n">CLV</th></tr></thead><tbody>
+      ${rows.map(r => `<tr onclick="location.hash='#/game/${r.game_id}'" style="cursor:pointer"><td class="rk">${r.week}</td><td><b>${esc(r.pick)}</b></td><td class="num">${r.posted_at.slice(5, 10)}</td><td class="n num">${shown(r)}</td><td class="n num">${closed(r)}</td><td class="n num ${r.clv > 0 ? 'pos' : r.clv < 0 ? 'neg' : ''}">${f(r.clv, r.market === 'Moneyline' ? '%' : 'pts')}</td></tr>`).join('')}
+    </tbody></table></div></details></div>`;
 }
 
 // ---------------------------------------------------------------- performance + simulator
@@ -417,6 +447,7 @@ function pagePerformance() {
         <tr><td>Correlation with Vegas spread</td><td class="n num">${M.corr_with_vegas_spread}</td><td class="n">—</td></tr></tbody></table></div></div>
       <div class="card"><h3>Win-probability calibration</h3><p class="sub">When the model says 70%, does the home team win about 70% of the time? Points on the dashed line mean yes.</p><div class="chart-box"><canvas id="cal"></canvas></div></div>
     </div>
+    ${splitCard()}
     ${foot()}`;
   const go = () => {
     $('#eo').textContent = sim.market === 'Moneyline' ? sim.edge + '%' : sim.edge + ' pts';
@@ -424,7 +455,7 @@ function pagePerformance() {
     const r = simulate(), n = r.length, nn = r.filter(x => !x.push).length, w = r.filter(x => x.won && !x.push).length, u = r.reduce((s, x) => s + x.pnl, 0);
     const seasons = [...new Set(r.map(x => x.s))].sort(), byS = seasons.map(s => { const z = r.filter(x => x.s === s); return {s, u: z.reduce((a, x) => a + x.pnl, 0), w: z.filter(x => x.won && !x.push).length / (z.filter(x => !x.push).length || 1), n: z.length}; });
     const up = byS.filter(x => x.u > 0).length, be = sim.market === 'Moneyline' ? null : .524;
-    $('#so').innerHTML = [[n.toLocaleString(), 'bets'], [pct(w / (nn || 1), 1), 'win rate' + (be ? ' (52.4% break-even)' : '')], [`<span class="${u >= 0 ? 'pos' : 'neg'}">${money(u * stake)}</span>`, `profit at $${stake}/bet`],
+    $('#so').innerHTML = [[n.toLocaleString(), 'bets'], [pct(w / (nn || 1), 1), 'win rate' + (be ? ' (52.4% break-even)' : '') + (nn ? `<br>${ci(w, nn)}` : '')], [`<span class="${u >= 0 ? 'pos' : 'neg'}">${money(u * stake)}</span>`, `profit at $${stake}/bet`],
       [`<span class="${u >= 0 ? 'pos' : 'neg'}">${sgn(100 * u / (n || 1), 1)}%</span>`, 'return on money bet'], [`${up} of ${byS.length}`, 'winning seasons']].map(([b, s]) => `<div><b class="num">${b}</b><small>${s}</small></div>`).join('');
     killCharts(); if (!chartDefaults()) return;
     let c = 0; const cum = byS.map(x => (c += x.u * stake));
