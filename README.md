@@ -4,6 +4,8 @@
 
 🏈 **Live site:** https://brycemhatch-eng.github.io/Hatch-s-Picks/
 
+Sister site to [Hatch's Hoops](https://brycemhatch-eng.github.io/Hoops/) (men's college basketball).
+
 The site rebuilds itself every morning with GitHub Actions. It pulls the latest play-by-play data and sportsbook odds, retrains the model, and publishes new picks.
 
 | Page | What it shows |
@@ -70,5 +72,9 @@ export ODDS_API_KEY=your_key   # optional; skips odds if missing
 python pipeline/run.py         # first run downloads ~500 MB of nflverse data
 cd docs && python -m http.server   # open http://localhost:8000
 ```
+
+## About
+
+Built by **Bryce Hatch**, Business Analytics at the University of Arizona. More projects: [Hatch's Hoops (college basketball)](https://github.com/brycemhatch-eng/Hoops) · [BNAN 430 data visualization portfolio](https://github.com/Bhatch7326/Bnan_430)
 
 *For research and entertainment. Not betting advice.*
