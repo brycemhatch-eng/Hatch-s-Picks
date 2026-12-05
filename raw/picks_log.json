@@ -2650,6 +2650,17 @@
 "side": "home",
 "week": 13
 },
+"2026_13_LAC_TB|Spread": {
+"edge": 3.5,
+"game_id": "2026_13_LAC_TB",
+"line": -6.0,
+"market": "Spread",
+"odds": -107.0,
+"pick": "TB -6",
+"posted_at": "2026-12-05 20:24",
+"side": "home",
+"week": 13
+},
 "2026_13_MIA_DEN|SU": {
 "edge": null,
 "game_id": "2026_13_MIA_DEN",
@@ -2754,6 +2765,17 @@
 "side": "away",
 "week": 14
 },
+"2026_14_ATL_CLE|Total": {
+"edge": 4.0,
+"game_id": "2026_14_ATL_CLE",
+"line": 40.5,
+"market": "Total",
+"odds": -109.0,
+"pick": "Under 40.5",
+"posted_at": "2026-12-05 20:24",
+"side": "under",
+"week": 14
+},
 "2026_14_BUF_GB|SU": {
 "edge": null,
 "game_id": "2026_14_BUF_GB",
@@ -2845,6 +2867,17 @@
 "pick": "PHI",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 14
+},
+"2026_14_IND_PHI|Total": {
+"edge": 4.4,
+"game_id": "2026_14_IND_PHI",
+"line": 42.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 42.5",
+"posted_at": "2026-12-05 20:24",
+"side": "under",
 "week": 14
 },
 "2026_14_KC_CIN|SU": {
