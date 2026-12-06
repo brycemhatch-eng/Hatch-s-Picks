@@ -2730,6 +2730,17 @@
 "side": "away",
 "week": 13
 },
+"2026_13_SF_NYG|Total": {
+"edge": 3.0,
+"game_id": "2026_13_SF_NYG",
+"line": 47.5,
+"market": "Total",
+"odds": -117.0,
+"pick": "Under 47.5",
+"posted_at": "2026-12-06 02:19",
+"side": "under",
+"week": 13
+},
 "2026_13_WAS_TEN|SU": {
 "edge": null,
 "game_id": "2026_13_WAS_TEN",
