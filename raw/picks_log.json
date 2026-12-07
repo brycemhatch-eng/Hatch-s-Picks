@@ -3054,6 +3054,17 @@
 "side": "home",
 "week": 14
 },
+"2026_14_TEN_DET|Total": {
+"edge": 4.2,
+"game_id": "2026_14_TEN_DET",
+"line": 55.5,
+"market": "Total",
+"odds": -117.0,
+"pick": "Under 55.5",
+"posted_at": "2026-12-07 02:31",
+"side": "under",
+"week": 14
+},
 "2026_15_ATL_WAS|SU": {
 "edge": null,
 "game_id": "2026_15_ATL_WAS",
