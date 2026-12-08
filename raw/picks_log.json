@@ -3089,6 +3089,17 @@
 "side": "away",
 "week": 15
 },
+"2026_15_BAL_PIT|Spread": {
+"edge": 3.5,
+"game_id": "2026_15_BAL_PIT",
+"line": -2.5,
+"market": "Spread",
+"odds": -115.0,
+"pick": "PIT -2.5",
+"posted_at": "2026-12-08 23:31",
+"side": "home",
+"week": 15
+},
 "2026_15_CHI_BUF|SU": {
 "edge": null,
 "game_id": "2026_15_CHI_BUF",
@@ -3099,6 +3110,17 @@
 "pick": "BUF",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 15
+},
+"2026_15_CHI_BUF|Total": {
+"edge": 4.2,
+"game_id": "2026_15_CHI_BUF",
+"line": 52.5,
+"market": "Total",
+"odds": -115.0,
+"pick": "Under 52.5",
+"posted_at": "2026-12-08 23:31",
+"side": "under",
 "week": 15
 },
 "2026_15_CIN_CAR|SU": {
@@ -3161,6 +3183,17 @@
 "side": "home",
 "week": 15
 },
+"2026_15_DET_MIN|Spread": {
+"edge": 3.0,
+"game_id": "2026_15_DET_MIN",
+"line": 2.5,
+"market": "Spread",
+"odds": -104.0,
+"pick": "DET +2.5",
+"posted_at": "2026-12-08 23:31",
+"side": "away",
+"week": 15
+},
 "2026_15_IND_TEN|SU": {
 "edge": null,
 "game_id": "2026_15_IND_TEN",
@@ -3171,6 +3204,17 @@
 "pick": "IND",
 "posted_at": "2026-10-15 14:56",
 "side": "away",
+"week": 15
+},
+"2026_15_IND_TEN|Total": {
+"edge": 3.3,
+"game_id": "2026_15_IND_TEN",
+"line": 46.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 46.5",
+"posted_at": "2026-12-08 23:31",
+"side": "under",
 "week": 15
 },
 "2026_15_JAX_HOU|SU": {
@@ -3221,6 +3265,17 @@
 "side": "home",
 "week": 15
 },
+"2026_15_NO_TB|Total": {
+"edge": 4.1,
+"game_id": "2026_15_NO_TB",
+"line": 42.5,
+"market": "Total",
+"odds": -109.0,
+"pick": "Under 42.5",
+"posted_at": "2026-12-08 23:31",
+"side": "under",
+"week": 15
+},
 "2026_15_NYJ_ARI|SU": {
 "edge": null,
 "game_id": "2026_15_NYJ_ARI",
@@ -3230,6 +3285,17 @@
 "p": 0.539,
 "pick": "ARI",
 "posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_NYJ_ARI|Spread": {
+"edge": 3.0,
+"game_id": "2026_15_NYJ_ARI",
+"line": 3.0,
+"market": "Spread",
+"odds": -104.0,
+"pick": "ARI +3",
+"posted_at": "2026-12-08 23:31",
 "side": "home",
 "week": 15
 },
