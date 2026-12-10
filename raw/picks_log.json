@@ -3019,6 +3019,17 @@
 "side": "home",
 "week": 14
 },
+"2026_14_PIT_JAX|Total": {
+"edge": 3.8,
+"game_id": "2026_14_PIT_JAX",
+"line": 38.5,
+"market": "Total",
+"odds": -109.0,
+"pick": "Over 38.5",
+"posted_at": "2026-12-10 02:57",
+"side": "over",
+"week": 14
+},
 "2026_14_TB_BAL|SU": {
 "edge": null,
 "game_id": "2026_14_TB_BAL",
