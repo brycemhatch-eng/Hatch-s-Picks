@@ -1,61 +1,89 @@
 {
- "fetched_at": "2026-12-11 10:53 UTC",
+ "fetched_at": "2026-12-12 05:47 UTC",
  "games": {
   "2026_14_TB_BAL": {
-   "temp_f": 54,
+   "temp_f": 55,
    "wind_mph": 9
   },
   "2026_14_NO_CAR": {
-   "temp_f": 57,
-   "wind_mph": 5
+   "temp_f": 54,
+   "wind_mph": 4
   },
   "2026_14_KC_CIN": {
-   "temp_f": 50,
+   "temp_f": 48,
    "wind_mph": 5
   },
   "2026_14_ATL_CLE": {
-   "temp_f": 46,
-   "wind_mph": 13
-  },
-  "2026_14_CHI_MIA": {
-   "temp_f": 80,
-   "wind_mph": 21
-  },
-  "2026_14_DEN_NYJ": {
-   "temp_f": 53,
-   "wind_mph": 9
-  },
-  "2026_14_IND_PHI": {
-   "temp_f": 54,
-   "wind_mph": 10
-  },
-  "2026_14_HOU_WAS": {
-   "temp_f": 53,
-   "wind_mph": 9
-  },
-  "2026_14_NYG_SEA": {
-   "temp_f": 45,
-   "wind_mph": 5
-  },
-  "2026_14_LA_SF": {
-   "temp_f": 57,
-   "wind_mph": 4
-  },
-  "2026_14_BUF_GB": {
-   "temp_f": 30,
-   "wind_mph": 6
-  },
-  "2026_14_PIT_JAX": {
-   "temp_f": 64,
-   "wind_mph": 2
-  },
-  "2026_15_SEA_PHI": {
    "temp_f": 43,
    "wind_mph": 7
   },
+  "2026_14_CHI_MIA": {
+   "temp_f": 82,
+   "wind_mph": 15
+  },
+  "2026_14_DEN_NYJ": {
+   "temp_f": 54,
+   "wind_mph": 10
+  },
+  "2026_14_IND_PHI": {
+   "temp_f": 53,
+   "wind_mph": 8
+  },
+  "2026_14_HOU_WAS": {
+   "temp_f": 55,
+   "wind_mph": 9
+  },
+  "2026_14_NYG_SEA": {
+   "temp_f": 47,
+   "wind_mph": 3
+  },
+  "2026_14_LA_SF": {
+   "temp_f": 58,
+   "wind_mph": 10
+  },
+  "2026_14_BUF_GB": {
+   "temp_f": 32,
+   "wind_mph": 9
+  },
+  "2026_14_PIT_JAX": {
+   "temp_f": 62,
+   "wind_mph": 5
+  },
+  "2026_15_SEA_PHI": {
+   "temp_f": 44,
+   "wind_mph": 12
+  },
   "2026_15_CHI_BUF": {
+   "temp_f": 30,
+   "wind_mph": 3
+  },
+  "2026_15_CIN_CAR": {
+   "temp_f": 51,
+   "wind_mph": 1
+  },
+  "2026_15_MIA_GB": {
+   "temp_f": 36,
+   "wind_mph": 11
+  },
+  "2026_15_CLE_NYG": {
+   "temp_f": 45,
+   "wind_mph": 6
+  },
+  "2026_15_BAL_PIT": {
    "temp_f": 38,
-   "wind_mph": 14
+   "wind_mph": 2
+  },
+  "2026_15_NO_TB": {
+   "temp_f": 63,
+   "wind_mph": 9
+  },
+  "2026_15_IND_TEN": {
+   "temp_f": 49,
+   "wind_mph": 4
+  },
+  "2026_15_ATL_WAS": {
+   "temp_f": 44,
+   "wind_mph": 2
   }
  }
 }

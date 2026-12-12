@@ -2799,6 +2799,17 @@
 "side": "away",
 "week": 14
 },
+"2026_14_BUF_GB|Total": {
+"edge": 3.8,
+"game_id": "2026_14_BUF_GB",
+"line": 50.5,
+"market": "Total",
+"odds": -101.0,
+"pick": "Under 50.5",
+"posted_at": "2026-12-12 05:49",
+"side": "under",
+"week": 14
+},
 "2026_14_CHI_MIA|SU": {
 "edge": null,
 "game_id": "2026_14_CHI_MIA",
@@ -3005,6 +3016,17 @@
 "pick": "SEA",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 14
+},
+"2026_14_NYG_SEA|Total": {
+"edge": 3.1,
+"game_id": "2026_14_NYG_SEA",
+"line": 39.5,
+"market": "Total",
+"odds": -112.0,
+"pick": "Over 39.5",
+"posted_at": "2026-12-12 05:49",
+"side": "over",
 "week": 14
 },
 "2026_14_PIT_JAX|SU": {
@@ -3320,6 +3342,17 @@
 "pick": "SEA",
 "posted_at": "2026-10-15 14:56",
 "side": "away",
+"week": 15
+},
+"2026_15_SEA_PHI|Total": {
+"edge": 3.1,
+"game_id": "2026_15_SEA_PHI",
+"line": 40.5,
+"market": "Total",
+"odds": -112.0,
+"pick": "Under 40.5",
+"posted_at": "2026-12-12 05:49",
+"side": "under",
 "week": 15
 },
 "2026_15_SF_LAC|SU": {
