@@ -3274,6 +3274,17 @@
 "side": "home",
 "week": 15
 },
+"2026_15_MIA_GB|Total": {
+"edge": 3.2,
+"game_id": "2026_15_MIA_GB",
+"line": 42.5,
+"market": "Total",
+"odds": -104.0,
+"pick": "Under 42.5",
+"posted_at": "2026-12-13 04:20",
+"side": "under",
+"week": 15
+},
 "2026_15_NE_KC|SU": {
 "edge": null,
 "game_id": "2026_15_NE_KC",
