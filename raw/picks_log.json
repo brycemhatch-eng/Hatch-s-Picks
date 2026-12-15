@@ -3168,6 +3168,17 @@
 "side": "away",
 "week": 15
 },
+"2026_15_CIN_CAR|Total": {
+"edge": 3.5,
+"game_id": "2026_15_CIN_CAR",
+"line": 55.5,
+"market": "Total",
+"odds": -107.0,
+"pick": "Under 55.5",
+"posted_at": "2026-12-15 10:01",
+"side": "under",
+"week": 15
+},
 "2026_15_CLE_NYG|SU": {
 "edge": null,
 "game_id": "2026_15_CLE_NYG",
@@ -3189,6 +3200,17 @@
 "p": 0.714,
 "pick": "LA",
 "posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 15
+},
+"2026_15_DAL_LA|Spread": {
+"edge": 3.0,
+"game_id": "2026_15_DAL_LA",
+"line": -3.5,
+"market": "Spread",
+"odds": -113.0,
+"pick": "LA -3.5",
+"posted_at": "2026-12-15 10:01",
 "side": "home",
 "week": 15
 },
