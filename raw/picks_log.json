@@ -3539,6 +3539,17 @@
 "side": "home",
 "week": 16
 },
+"2026_16_HOU_PHI|Total": {
+"edge": 3.4,
+"game_id": "2026_16_HOU_PHI",
+"line": 41.5,
+"market": "Total",
+"odds": -106.0,
+"pick": "Under 41.5",
+"posted_at": "2026-12-16 21:01",
+"side": "under",
+"week": 16
+},
 "2026_16_JAX_DAL|SU": {
 "edge": null,
 "game_id": "2026_16_JAX_DAL",
