@@ -3272,6 +3272,17 @@
 "side": "under",
 "week": 15
 },
+"2026_15_JAX_HOU|Moneyline": {
+"edge": 6.5,
+"game_id": "2026_15_JAX_HOU",
+"line": null,
+"market": "Moneyline",
+"odds": 152.0,
+"pick": "JAX ML",
+"posted_at": "2026-12-16 05:55",
+"side": "away",
+"week": 15
+},
 "2026_15_JAX_HOU|SU": {
 "edge": null,
 "game_id": "2026_15_JAX_HOU",
@@ -3282,6 +3293,28 @@
 "pick": "JAX",
 "posted_at": "2026-10-15 14:56",
 "side": "away",
+"week": 15
+},
+"2026_15_JAX_HOU|Spread": {
+"edge": 7.0,
+"game_id": "2026_15_JAX_HOU",
+"line": 3.5,
+"market": "Spread",
+"odds": -120.0,
+"pick": "JAX +3.5",
+"posted_at": "2026-12-16 05:55",
+"side": "away",
+"week": 15
+},
+"2026_15_JAX_HOU|Total": {
+"edge": 3.3,
+"game_id": "2026_15_JAX_HOU",
+"line": 42.5,
+"market": "Total",
+"odds": -114.0,
+"pick": "Over 42.5",
+"posted_at": "2026-12-16 05:55",
+"side": "over",
 "week": 15
 },
 "2026_15_MIA_GB|SU": {
@@ -3400,6 +3433,17 @@
 "side": "away",
 "week": 15
 },
+"2026_15_SF_LAC|Total": {
+"edge": 3.1,
+"game_id": "2026_15_SF_LAC",
+"line": 50.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 50.5",
+"posted_at": "2026-12-16 05:55",
+"side": "under",
+"week": 15
+},
 "2026_16_ARI_NO|SU": {
 "edge": null,
 "game_id": "2026_16_ARI_NO",
@@ -3410,6 +3454,17 @@
 "pick": "NO",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 16
+},
+"2026_16_ARI_NO|Spread": {
+"edge": 3.0,
+"game_id": "2026_16_ARI_NO",
+"line": 3.5,
+"market": "Spread",
+"odds": -117.0,
+"pick": "ARI +3.5",
+"posted_at": "2026-12-16 05:55",
+"side": "away",
 "week": 16
 },
 "2026_16_BUF_DEN|SU": {
@@ -3532,6 +3587,17 @@
 "side": "away",
 "week": 16
 },
+"2026_16_NE_NYJ|Spread": {
+"edge": 3.2,
+"game_id": "2026_16_NE_NYJ",
+"line": 2.5,
+"market": "Spread",
+"odds": -109.0,
+"pick": "NE +2.5",
+"posted_at": "2026-12-16 05:55",
+"side": "away",
+"week": 16
+},
 "2026_16_NYG_DET|SU": {
 "edge": null,
 "game_id": "2026_16_NYG_DET",
@@ -3541,6 +3607,17 @@
 "p": 0.775,
 "pick": "DET",
 "posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_NYG_DET|Spread": {
+"edge": 5.0,
+"game_id": "2026_16_NYG_DET",
+"line": -6.5,
+"market": "Spread",
+"odds": -110.0,
+"pick": "DET -6.5",
+"posted_at": "2026-12-16 05:55",
 "side": "home",
 "week": 16
 },
@@ -3578,6 +3655,17 @@
 "pick": "LV",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 16
+},
+"2026_16_TEN_LV|Total": {
+"edge": 3.0,
+"game_id": "2026_16_TEN_LV",
+"line": 49.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 49.5",
+"posted_at": "2026-12-16 05:55",
+"side": "under",
 "week": 16
 },
 "2026_16_WAS_MIN|SU": {
