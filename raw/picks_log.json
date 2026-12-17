@@ -3527,6 +3527,17 @@
 "side": "home",
 "week": 16
 },
+"2026_16_GB_CHI|Total": {
+"edge": 5.9,
+"game_id": "2026_16_GB_CHI",
+"line": 49.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 49.5",
+"posted_at": "2026-12-17 17:55",
+"side": "under",
+"week": 16
+},
 "2026_16_HOU_PHI|SU": {
 "edge": null,
 "game_id": "2026_16_HOU_PHI",
