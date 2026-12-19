@@ -3515,6 +3515,17 @@
 "side": "home",
 "week": 16
 },
+"2026_16_CLE_BAL|Total": {
+"edge": 3.6,
+"game_id": "2026_16_CLE_BAL",
+"line": 42.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 42.5",
+"posted_at": "2026-12-19 16:59",
+"side": "under",
+"week": 16
+},
 "2026_16_GB_CHI|SU": {
 "edge": null,
 "game_id": "2026_16_GB_CHI",
