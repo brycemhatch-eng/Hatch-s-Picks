@@ -3596,6 +3596,17 @@
 "side": "home",
 "week": 16
 },
+"2026_16_LAC_MIA|Total": {
+"edge": 4.4,
+"game_id": "2026_16_LAC_MIA",
+"line": 42.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 42.5",
+"posted_at": "2026-12-19 23:52",
+"side": "under",
+"week": 16
+},
 "2026_16_LA_SEA|SU": {
 "edge": null,
 "game_id": "2026_16_LA_SEA",
