@@ -3364,6 +3364,17 @@
 "side": "home",
 "week": 15
 },
+"2026_15_NO_TB|Spread": {
+"edge": 3.0,
+"game_id": "2026_15_NO_TB",
+"line": -6.5,
+"market": "Spread",
+"odds": -111.0,
+"pick": "TB -6.5",
+"posted_at": "2026-12-20 17:17",
+"side": "home",
+"week": 15
+},
 "2026_15_NO_TB|Total": {
 "edge": 4.1,
 "game_id": "2026_15_NO_TB",
@@ -3558,6 +3569,17 @@
 "p": 0.516,
 "pick": "PHI",
 "posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_HOU_PHI|Spread": {
+"edge": 3.2,
+"game_id": "2026_16_HOU_PHI",
+"line": 8.5,
+"market": "Spread",
+"odds": -110.0,
+"pick": "PHI +8.5",
+"posted_at": "2026-12-20 17:17",
 "side": "home",
 "week": 16
 },
