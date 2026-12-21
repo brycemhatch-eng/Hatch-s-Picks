@@ -3501,6 +3501,17 @@
 "side": "away",
 "week": 16
 },
+"2026_16_BUF_DEN|Total": {
+"edge": 3.2,
+"game_id": "2026_16_BUF_DEN",
+"line": 52.5,
+"market": "Total",
+"odds": -113.0,
+"pick": "Under 52.5",
+"posted_at": "2026-12-21 21:02",
+"side": "under",
+"week": 16
+},
 "2026_16_CAR_PIT|SU": {
 "edge": null,
 "game_id": "2026_16_CAR_PIT",
@@ -3661,6 +3672,17 @@
 "pick": "SEA",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 16
+},
+"2026_16_LA_SEA|Total": {
+"edge": 3.3,
+"game_id": "2026_16_LA_SEA",
+"line": 40.5,
+"market": "Total",
+"odds": -108.0,
+"pick": "Over 40.5",
+"posted_at": "2026-12-21 21:02",
+"side": "over",
 "week": 16
 },
 "2026_16_NE_NYJ|SU": {
