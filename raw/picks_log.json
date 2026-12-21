@@ -3226,6 +3226,17 @@
 "side": "away",
 "week": 15
 },
+"2026_15_DET_MIN|Moneyline": {
+"edge": 5.0,
+"game_id": "2026_15_DET_MIN",
+"line": null,
+"market": "Moneyline",
+"odds": 158.0,
+"pick": "DET ML",
+"posted_at": "2026-12-21 00:24",
+"side": "away",
+"week": 15
+},
 "2026_15_DET_MIN|SU": {
 "edge": null,
 "game_id": "2026_15_DET_MIN",
@@ -3514,6 +3525,17 @@
 "side": "away",
 "week": 16
 },
+"2026_16_CIN_IND|Total": {
+"edge": 4.9,
+"game_id": "2026_16_CIN_IND",
+"line": 53.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 53.5",
+"posted_at": "2026-12-21 00:24",
+"side": "under",
+"week": 16
+},
 "2026_16_CLE_BAL|SU": {
 "edge": null,
 "game_id": "2026_16_CLE_BAL",
@@ -3708,6 +3730,17 @@
 "p": 0.701,
 "pick": "ATL",
 "posted_at": "2026-10-15 14:56",
+"side": "home",
+"week": 16
+},
+"2026_16_TB_ATL|Spread": {
+"edge": 3.2,
+"game_id": "2026_16_TB_ATL",
+"line": 3.0,
+"market": "Spread",
+"odds": -112.0,
+"pick": "ATL +3",
+"posted_at": "2026-12-21 00:24",
 "side": "home",
 "week": 16
 },
