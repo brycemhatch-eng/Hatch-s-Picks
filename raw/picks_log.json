@@ -3639,6 +3639,17 @@
 "side": "away",
 "week": 16
 },
+"2026_16_JAX_DAL|Total": {
+"edge": 3.0,
+"game_id": "2026_16_JAX_DAL",
+"line": 54.5,
+"market": "Total",
+"odds": -105.0,
+"pick": "Under 54.5",
+"posted_at": "2026-12-23 18:59",
+"side": "under",
+"week": 16
+},
 "2026_16_LAC_MIA|SU": {
 "edge": null,
 "game_id": "2026_16_LAC_MIA",
@@ -4021,6 +4032,17 @@
 "side": "home",
 "week": 17
 },
+"2026_17_NO_ATL|Total": {
+"edge": 3.6,
+"game_id": "2026_17_NO_ATL",
+"line": 45.5,
+"market": "Total",
+"odds": -114.0,
+"pick": "Under 45.5",
+"posted_at": "2026-12-23 18:59",
+"side": "under",
+"week": 17
+},
 "2026_17_NYG_DAL|SU": {
 "edge": null,
 "game_id": "2026_17_NYG_DAL",
@@ -4055,6 +4077,17 @@
 "pick": "PIT",
 "posted_at": "2026-10-15 14:56",
 "side": "away",
+"week": 17
+},
+"2026_17_PIT_TEN|Total": {
+"edge": 3.2,
+"game_id": "2026_17_PIT_TEN",
+"line": 41.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 41.5",
+"posted_at": "2026-12-23 18:59",
+"side": "under",
 "week": 17
 },
 "2026_17_SEA_CAR|SU": {
