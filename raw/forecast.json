@@ -1,41 +1,45 @@
 {
- "fetched_at": "2026-12-25 01:17 UTC",
+ "fetched_at": "2026-12-25 18:40 UTC",
  "games": {
   "2026_16_GB_CHI": {
-   "temp_f": 27,
-   "wind_mph": 15
+   "temp_f": 29,
+   "wind_mph": 16
   },
   "2026_16_BUF_DEN": {
    "temp_f": 56,
-   "wind_mph": 2
+   "wind_mph": 4
   },
   "2026_16_LA_SEA": {
-   "temp_f": 42,
-   "wind_mph": 9
+   "temp_f": 44,
+   "wind_mph": 6
   },
   "2026_16_CLE_BAL": {
-   "temp_f": 45,
-   "wind_mph": 11
+   "temp_f": 44,
+   "wind_mph": 7
   },
   "2026_16_LAC_MIA": {
-   "temp_f": 78,
-   "wind_mph": 8
+   "temp_f": 75,
+   "wind_mph": 7
   },
   "2026_16_NE_NYJ": {
    "temp_f": 46,
    "wind_mph": 4
   },
   "2026_16_CAR_PIT": {
-   "temp_f": 40,
+   "temp_f": 46,
    "wind_mph": 4
   },
   "2026_16_SF_KC": {
-   "temp_f": 48,
+   "temp_f": 46,
    "wind_mph": 5
   },
   "2026_17_BAL_CIN": {
-   "temp_f": 32,
-   "wind_mph": 4
+   "temp_f": 41,
+   "wind_mph": 2
+  },
+  "2026_17_WAS_JAX": {
+   "temp_f": 60,
+   "wind_mph": 5
   }
  }
 }

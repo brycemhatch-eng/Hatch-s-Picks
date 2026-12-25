@@ -3536,6 +3536,17 @@
 "side": "away",
 "week": 16
 },
+"2026_16_CIN_IND|Spread": {
+"edge": 3.5,
+"game_id": "2026_16_CIN_IND",
+"line": 8.5,
+"market": "Spread",
+"odds": -114.0,
+"pick": "IND +8.5",
+"posted_at": "2026-12-25 18:42",
+"side": "home",
+"week": 16
+},
 "2026_16_CIN_IND|Total": {
 "edge": 4.9,
 "game_id": "2026_16_CIN_IND",
@@ -4065,6 +4076,17 @@
 "pick": "SF",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 17
+},
+"2026_17_PHI_SF|Total": {
+"edge": 4.0,
+"game_id": "2026_17_PHI_SF",
+"line": 46.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 46.5",
+"posted_at": "2026-12-25 18:42",
+"side": "under",
 "week": 17
 },
 "2026_17_PIT_TEN|SU": {
