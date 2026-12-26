@@ -3776,6 +3776,17 @@
 "side": "away",
 "week": 16
 },
+"2026_16_SF_KC|Total": {
+"edge": 3.0,
+"game_id": "2026_16_SF_KC",
+"line": 46.5,
+"market": "Total",
+"odds": -119.0,
+"pick": "Over 46.5",
+"posted_at": "2026-12-26 17:40",
+"side": "over",
+"week": 16
+},
 "2026_16_TB_ATL|SU": {
 "edge": null,
 "game_id": "2026_16_TB_ATL",
@@ -3947,6 +3958,17 @@
 "pick": "GB",
 "posted_at": "2026-10-15 14:56",
 "side": "home",
+"week": 17
+},
+"2026_17_HOU_GB|Total": {
+"edge": 3.0,
+"game_id": "2026_17_HOU_GB",
+"line": 46.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Under 46.5",
+"posted_at": "2026-12-26 17:40",
+"side": "under",
 "week": 17
 },
 "2026_17_IND_CLE|SU": {
