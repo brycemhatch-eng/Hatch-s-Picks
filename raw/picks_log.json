@@ -3822,6 +3822,17 @@
 "side": "home",
 "week": 16
 },
+"2026_16_TEN_LV|Spread": {
+"edge": 3.0,
+"game_id": "2026_16_TEN_LV",
+"line": 3.0,
+"market": "Spread",
+"odds": -112.0,
+"pick": "TEN +3",
+"posted_at": "2026-12-27 18:01",
+"side": "away",
+"week": 16
+},
 "2026_16_TEN_LV|Total": {
 "edge": 3.0,
 "game_id": "2026_16_TEN_LV",
