@@ -3948,6 +3948,17 @@
 "side": "away",
 "week": 17
 },
+"2026_17_DET_CHI|Spread": {
+"edge": 3.7,
+"game_id": "2026_17_DET_CHI",
+"line": 4.5,
+"market": "Spread",
+"odds": -112.0,
+"pick": "DET +4.5",
+"posted_at": "2026-12-28 22:22",
+"side": "away",
+"week": 17
+},
 "2026_17_DET_CHI|Total": {
 "edge": 5.2,
 "game_id": "2026_17_DET_CHI",
@@ -4016,6 +4027,17 @@
 "pick": "LA",
 "posted_at": "2026-10-15 14:56",
 "side": "away",
+"week": 17
+},
+"2026_17_LA_TB|Total": {
+"edge": 3.4,
+"game_id": "2026_17_LA_TB",
+"line": 40.5,
+"market": "Total",
+"odds": -110.0,
+"pick": "Over 40.5",
+"posted_at": "2026-12-28 22:22",
+"side": "over",
 "week": 17
 },
 "2026_17_LV_ARI|SU": {
