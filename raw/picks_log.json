@@ -3868,6 +3868,17 @@
 "side": "home",
 "week": 17
 },
+"2026_17_BAL_CIN|Spread": {
+"edge": 3.8,
+"game_id": "2026_17_BAL_CIN",
+"line": 10.5,
+"market": "Spread",
+"odds": -109.0,
+"pick": "BAL +10.5",
+"posted_at": "2026-12-30 19:28",
+"side": "away",
+"week": 17
+},
 "2026_17_BAL_CIN|Total": {
 "edge": 4.3,
 "game_id": "2026_17_BAL_CIN",
