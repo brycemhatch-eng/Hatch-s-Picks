@@ -4016,6 +4016,17 @@
 "side": "away",
 "week": 17
 },
+"2026_17_IND_CLE|Spread": {
+"edge": 3.0,
+"game_id": "2026_17_IND_CLE",
+"line": 6.5,
+"market": "Spread",
+"odds": -110.0,
+"pick": "IND +6.5",
+"posted_at": "2026-12-31 19:49",
+"side": "away",
+"week": 17
+},
 "2026_17_KC_LAC|SU": {
 "edge": null,
 "game_id": "2026_17_KC_LAC",
